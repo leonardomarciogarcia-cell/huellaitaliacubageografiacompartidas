@@ -1,0 +1,3045 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Geografías compartidas | Presencias italianas en la arquitectura de La Habana</title>
+  <meta name="description" content="Presencias italianas en la evolución arquitectónica de La Habana: Fortaleza, Palacio y Utopía.">
+  <style>
+    /* Tipografías locales (OFL): ver assets/fonts/LICENSE-fuentes.txt */
+    @font-face { font-family: 'Inter'; font-style: normal; font-weight: 900; font-display: swap; src: url('assets/fonts/inter-900.woff2') format('woff2'); }
+    @font-face { font-family: 'Libre Baskerville'; font-style: normal; font-weight: 400; font-display: swap; src: url('assets/fonts/libre-baskerville-400-normal.woff2') format('woff2'); }
+    @font-face { font-family: 'Libre Baskerville'; font-style: italic; font-weight: 400; font-display: swap; src: url('assets/fonts/libre-baskerville-400-italic.woff2') format('woff2'); }
+    @font-face { font-family: 'Libre Baskerville'; font-style: italic; font-weight: 700; font-display: swap; src: url('assets/fonts/libre-baskerville-700-italic.woff2') format('woff2'); }
+    @font-face { font-family: 'Bebas Neue'; font-style: normal; font-weight: 400; font-display: swap; src: url('assets/fonts/bebas-neue-400.woff2') format('woff2'); }
+    @font-face { font-family: 'Cormorant Garamond'; font-style: normal; font-weight: 400; font-display: swap; src: url('assets/fonts/cormorant-garamond-400-normal.woff2') format('woff2'); }
+    @font-face { font-family: 'Cormorant Garamond'; font-style: italic; font-weight: 400; font-display: swap; src: url('assets/fonts/cormorant-garamond-400-italic.woff2') format('woff2'); }
+    @font-face { font-family: 'Cormorant Garamond'; font-style: normal; font-weight: 600; font-display: swap; src: url('assets/fonts/cormorant-garamond-600-normal.woff2') format('woff2'); }
+    @font-face { font-family: 'Cormorant Garamond'; font-style: italic; font-weight: 600; font-display: swap; src: url('assets/fonts/cormorant-garamond-600-italic.woff2') format('woff2'); }
+    @font-face { font-family: 'Cormorant Garamond'; font-style: normal; font-weight: 700; font-display: swap; src: url('assets/fonts/cormorant-garamond-700-normal.woff2') format('woff2'); }
+    @font-face { font-family: 'Cormorant Garamond'; font-style: italic; font-weight: 700; font-display: swap; src: url('assets/fonts/cormorant-garamond-700-italic.woff2') format('woff2'); }
+    @font-face { font-family: 'JetBrains Mono'; font-style: normal; font-weight: 400; font-display: swap; src: url('assets/fonts/jetbrains-mono-400.woff2') format('woff2'); }
+    @font-face { font-family: 'JetBrains Mono'; font-style: normal; font-weight: 500; font-display: swap; src: url('assets/fonts/jetbrains-mono-500.woff2') format('woff2'); }
+    @font-face { font-family: 'JetBrains Mono'; font-style: normal; font-weight: 700; font-display: swap; src: url('assets/fonts/jetbrains-mono-700.woff2') format('woff2'); }
+
+    /* ==========================================================================
+       BASE: cartel serigráfico "Geografías compartidas"
+       ========================================================================== */
+    :root {
+      --bg-carbon: #0a0a0a;
+      --bg-carbon-card: #111111;
+      --text-chalk: #f7f7f4;
+      --text-muted: #a6a69f;
+      --cream: #f0e8d6;
+      --green-poster: #4c8c47;
+      --red-poster: #d9291f;
+      --green-screenprint: #4c8c47;
+      --red-crimson: #d9291f;
+      --blue-cobalt: #1f4278;
+      --blue-accent: #2e62b3;
+      --blue-line: #1a6fe0;
+      --blue-node: #123a7a;
+      --font-headline: 'Bebas Neue', Impact, sans-serif;
+      --font-editorial: 'Cormorant Garamond', Georgia, serif;
+      --font-technical: 'JetBrains Mono', monospace;
+      --font-display: 'Inter', 'Helvetica Neue', Arial, sans-serif;
+      --font-serif: 'Libre Baskerville', Georgia, 'Times New Roman', serif;
+      /* 1u = 1 % del ancho del cartel (alternativa si el navegador no admite cqw) */
+      --u: calc(min(100vw - 24px, 960px) / 100);
+    }
+    @supports (width: 1cqw) {
+      .poster-container { container-type: inline-size; --u: 1cqw; }
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      background-color: #050505;
+      color: var(--cream);
+      font-family: var(--font-serif);
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      overflow-x: hidden;
+      padding: 24px 12px 60px;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    .poster-container {
+      position: relative;
+      width: 100%;
+      max-width: 960px;
+      background-color: var(--bg-carbon);
+      box-shadow: 0 30px 80px rgba(0, 0, 0, 0.95), 0 0 0 1px rgba(255, 255, 255, 0.08);
+      overflow: hidden;
+    }
+
+    .screenprint-grain {
+      position: absolute; inset: 0; pointer-events: none; z-index: 90;
+      opacity: 0.18; mix-blend-mode: overlay;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 400 400' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.7'/%3E%3C/svg%3E");
+    }
+
+    /* ---- Título ---- */
+    .poster-head {
+      position: relative;
+      z-index: 6;
+      padding: calc(var(--u) * 3.3) calc(var(--u) * 3.9) 0;
+    }
+    .poster-title {
+      font-family: var(--font-display);
+      font-weight: 900;
+      font-size: calc(var(--u) * 11);
+      line-height: 0.86;
+      letter-spacing: -0.045em;
+      text-transform: uppercase;
+      color: var(--cream);
+    }
+    .poster-title .t1, .poster-title .t2 { display: block; }
+    .poster-title .t2 { color: var(--green-poster); }
+
+    /* ---- Franjas ---- */
+    .band-body { position: relative; }
+    .band-stage {
+      position: relative;
+      width: 100%;
+      overflow: hidden;
+    }
+    .band-1 .band-stage { aspect-ratio: 1024 / 422; }
+    .band-2 .band-stage { aspect-ratio: 1024 / 436; }
+    .band-3 .band-stage { aspect-ratio: 1024 / 333; }
+
+    /* El círculo queda siempre DETRÁS de la imagen */
+    .band-disc {
+      position: absolute;
+      z-index: 1;
+      border-radius: 50%;
+      aspect-ratio: 1 / 1;
+      pointer-events: none;
+      transform-origin: 50% 25%;
+      transition: transform 0.35s cubic-bezier(0.22, 0.61, 0.36, 1);
+    }
+    /* Al señalar un edificio (o enfocarlo con el teclado), su disco de fondo crece */
+    .band-stage:has(.band-work:focus-visible) .band-disc { transform: scale(var(--disc-grow, 1.12)); }
+    @media (hover: hover) {
+      .band-stage:has(.band-work:hover) .band-disc { transform: scale(var(--disc-grow, 1.12)); }
+    }
+    .band-1 .band-disc { background: var(--green-poster); left: 58.4%; top: 2.6%; width: 33.2%; }
+    .band-2 .band-disc { background: var(--red-poster);   left: 61.6%; top: 3%;   width: 30.2%; }
+    .band-3 .band-disc { background: var(--cream); --disc-grow: 1.1; left: 25.7%; top: 3.3%; width: 37.6%;
+      clip-path: inset(0 0 34% 0); }   /* el verde acaba antes de la base, como en la referencia */
+
+    /* Cada edificio ocupa su caja (anchura y posición calculadas para conservar su tamaño en el diseño) */
+    .band-work.sculpture-item {
+      position: absolute;
+      left: var(--img-l, 0%);
+      bottom: 0;
+      width: var(--img-w, 100%);
+      height: 100%;
+      z-index: 4;
+    }
+    .band-img {
+      position: absolute;
+      left: 0;
+      bottom: 0;
+      display: block;
+      width: 100%;
+      height: auto;
+      user-select: none;
+      transition: filter 0.3s ease;
+    }
+    .band-work:hover .band-img { filter: brightness(1.1) contrast(1.05); }
+    .band-work.sculpture-item:focus-visible { outline: 2px dashed var(--blue-line); outline-offset: -6px; }
+    .sculpture-item::after { left: var(--tip-x, 50%); }
+
+    .band-rule { position: relative; z-index: 5; height: calc(var(--u) * 0.78); }
+    .rule-green { background: var(--green-poster); }
+    .rule-red { background: var(--red-poster); }
+
+    /* ---- Texto de cabecera sobre la franja 1 ---- */
+    .hero-text {
+      position: absolute;
+      z-index: 6;
+      left: calc(var(--u) * 3.9);
+      top: calc(var(--u) * 1.6);
+      width: calc(var(--u) * 46);
+    }
+    .hero-subtitle {
+      font-family: var(--font-serif);
+      font-style: italic;
+      font-weight: 400;
+      font-size: calc(var(--u) * 2.67);
+      line-height: 1.22;
+      color: var(--cream);
+    }
+    .hero-rule {
+      width: calc(var(--u) * 7.4);
+      height: calc(var(--u) * 0.62);
+      background: var(--red-poster);
+      margin: calc(var(--u) * 2.7) 0 calc(var(--u) * 2.1);
+    }
+    .hero-heading {
+      font-family: var(--font-serif);
+      font-style: italic;
+      font-weight: 700;
+      font-size: calc(var(--u) * 3.15);
+      line-height: 1.15;
+      color: var(--cream);
+      white-space: nowrap;
+    }
+    .hero-para {
+      font-family: var(--font-serif);
+      font-weight: 400;
+      font-size: calc(var(--u) * 1.78);
+      line-height: 1.42;
+      margin-top: calc(var(--u) * 1.3);
+      color: var(--cream);
+    }
+
+    /* ---- Pie ---- */
+    .poster-footer {
+      position: relative;
+      z-index: 6;
+      padding: calc(var(--u) * 2.5) calc(var(--u) * 4.7) calc(var(--u) * 3);
+    }
+    .footer-row { display: flex; align-items: center; gap: calc(var(--u) * 2); }
+    .footer-row .line { flex: 1; height: 1px; background: rgba(240, 232, 214, 0.75); }
+    .footer-quote {
+      font-family: var(--font-serif);
+      font-style: italic;
+      font-size: calc(var(--u) * 1.95);
+      color: var(--cream);
+      white-space: nowrap;
+    }
+    .header-hint { margin-top: calc(var(--u) * 1.4); text-align: center; }
+
+    /* ---- Móvil: el texto pasa por encima de la imagen ---- */
+    @media (max-width: 700px) {
+      .hero-text { position: static; width: auto; padding: 18px 5% 14px; }
+      .hero-subtitle { font-size: 19px; }
+      .hero-rule { width: 46px; height: 4px; margin: 16px 0 14px; }
+      .hero-heading { font-size: 21px; white-space: normal; }
+      .hero-para { font-size: 15px; margin-top: 8px; }
+      .footer-quote { font-size: 15px; white-space: normal; text-align: center; }
+      .footer-row .line { display: none; }
+      .poster-footer { padding: 22px 6% 28px; }
+    }
+
+    /* Respeta la preferencia de movimiento reducido */
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { animation: none !important; transition: none !important; }
+    }
+    @media print { .modal-overlay, .lightbox-overlay { display: none !important; } }
+
+    /* Esculturas pulsables: etiqueta flotante (nombre · año) al pasar el cursor o enfocar */
+    .sculpture-item {
+      position: relative;
+      cursor: pointer;
+    }
+    .sculpture-item:hover { z-index: 20; }
+    .sculpture-item:focus-visible { z-index: 20; outline: 2px dashed var(--blue-line); outline-offset: 4px; }
+    .sculpture-item::after {
+      content: attr(data-label);
+      position: absolute;
+      left: 50%;
+      bottom: 10px;
+      transform: translate(-50%, 4px);
+      width: max-content;
+      max-width: 170px;
+      text-align: center;
+      background: rgba(10, 10, 10, 0.94);
+      border: 1px solid var(--blue-line);
+      border-radius: 3px;
+      padding: 4px 9px;
+      color: #ffffff;
+      font-family: var(--font-technical);
+      font-size: 10.5px;
+      line-height: 1.3;
+      letter-spacing: 0.8px;
+      text-transform: uppercase;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.2s ease, transform 0.2s ease;
+      z-index: 30;
+    }
+    .sculpture-item:hover::after,
+    .sculpture-item:focus-visible::after {
+      opacity: 1;
+      transform: translate(-50%, 0);
+    }
+
+
+    /* Pista de interacción bajo el encabezado */
+    .header-hint {
+      margin-top: 16px;
+      font-family: var(--font-technical);
+      font-size: 11px;
+      letter-spacing: 1.2px;
+      text-transform: uppercase;
+      color: #6fa3ea;
+    }
+
+
+    /* ==========================================================================
+       MODAL DE DETALLE ESCULTÓRICO INTERACTIVO
+       ========================================================================== */
+    .modal-overlay {
+      position: fixed;
+      inset: 0;
+      z-index: 1000;
+      background: rgba(0, 0, 0, 0.85);
+      backdrop-filter: blur(8px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+    .modal-overlay.open {
+      display: flex;
+      animation: modalFadeIn 0.25s ease-out;
+    }
+    @keyframes modalFadeIn {
+      from { opacity: 0; transform: scale(0.97); }
+      to { opacity: 1; transform: scale(1); }
+    }
+
+    .modal-card {
+      background: #111111;
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      width: 100%;
+      max-width: 620px;
+      border-radius: 8px;
+      padding: 30px;
+      position: relative;
+      box-shadow: 0 25px 60px rgba(0,0,0,0.9);
+      color: var(--text-chalk);
+    }
+
+    .modal-close-btn {
+      position: absolute;
+      top: 18px;
+      right: 18px;
+      background: #202020;
+      border: 1px solid rgba(255,255,255,0.2);
+      color: #fff;
+      font-family: var(--font-technical);
+      font-size: 13px;
+      padding: 4px 10px;
+      border-radius: 4px;
+      cursor: pointer;
+    }
+    .modal-close-btn:hover {
+      background: var(--red-crimson);
+    }
+
+    .modal-year-pill {
+      display: inline-block;
+      font-family: var(--font-technical);
+      font-size: 11px;
+      color: #93c5fd;
+      background: rgba(31, 66, 120, 0.4);
+      border: 1px solid #2e62b3;
+      padding: 2px 10px;
+      border-radius: 4px;
+      margin-bottom: 10px;
+      letter-spacing: 1px;
+    }
+
+    .modal-sculpture-title {
+      font-family: var(--font-headline);
+      font-size: 32px;
+      letter-spacing: 0.8px;
+      margin-bottom: 6px;
+      line-height: 1.1;
+    }
+
+    .modal-sculptor {
+      font-family: var(--font-editorial);
+      font-size: 18px;
+      font-style: italic;
+      color: #bbb;
+      margin-bottom: 18px;
+    }
+
+    .modal-body-text {
+      font-family: var(--font-editorial);
+      font-size: 17px;
+      line-height: 1.5;
+      color: #deded8;
+      margin-bottom: 20px;
+    }
+
+    .modal-specs-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 12px;
+      background: #090909;
+      padding: 14px;
+      border-radius: 6px;
+      border: 1px solid rgba(255,255,255,0.08);
+      font-family: var(--font-technical);
+      font-size: 11px;
+    }
+    .modal-spec-label {
+      color: #7997c2;
+      text-transform: uppercase;
+      font-size: 9.5px;
+      letter-spacing: 1px;
+      margin-bottom: 2px;
+    }
+    .modal-spec-val {
+      color: #f0f0eb;
+      font-weight: 500;
+    }
+
+    .modal-card [hidden] { display: none !important; }
+    .modal-card { max-height: calc(100vh - 32px); overflow-y: auto; }
+
+    /* Miniatura de la obra en el popup */
+    .modal-thumb {
+      margin: 4px 0 16px;
+      height: 190px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: #090909;
+      border: 1px solid rgba(255,255,255,0.08);
+      border-radius: 6px;
+      overflow: hidden;
+    }
+    .modal-thumb img {
+      max-width: 100%;
+      max-height: 100%;
+      width: auto;
+      height: auto;
+      object-fit: contain;
+    }
+
+    /* Obras del período (popup de un año) */
+    .modal-works { margin-top: 16px; }
+    .modal-works-label {
+      font-family: var(--font-technical);
+      font-size: 10.5px;
+      letter-spacing: 1.2px;
+      text-transform: uppercase;
+      color: #8a8a84;
+      margin-bottom: 8px;
+    }
+    .modal-works-list { display: flex; flex-wrap: wrap; gap: 8px; }
+    .modal-work-btn {
+      font-family: var(--font-technical);
+      font-size: 11px;
+      letter-spacing: 0.6px;
+      color: #ffffff;
+      background: rgba(31, 66, 120, 0.35);
+      border: 1px solid var(--blue-line);
+      border-radius: 4px;
+      padding: 7px 11px;
+      cursor: pointer;
+      transition: background 0.2s ease;
+    }
+    .modal-work-btn:hover { background: var(--blue-accent); }
+
+    /* Navegación anterior / siguiente */
+    .modal-nav {
+      margin-top: 20px;
+      padding-top: 14px;
+      border-top: 1px dashed rgba(255,255,255,0.14);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+    .modal-nav-btn {
+      font-family: var(--font-technical);
+      font-size: 11px;
+      letter-spacing: 0.8px;
+      text-transform: uppercase;
+      color: #ffffff;
+      background: transparent;
+      border: 1px solid rgba(255,255,255,0.22);
+      border-radius: 4px;
+      padding: 7px 12px;
+      cursor: pointer;
+      transition: background 0.2s ease, border-color 0.2s ease;
+    }
+    .modal-nav-btn:hover { background: rgba(255,255,255,0.08); border-color: var(--blue-line); }
+    .modal-nav-label {
+      font-family: var(--font-technical);
+      font-size: 11px;
+      letter-spacing: 1px;
+      color: #7997c2;
+    }
+    .modal-card button:focus-visible { outline: 2px solid #ffffff; outline-offset: 2px; }
+
+    /* Miniatura pulsable del popup */
+    .modal-thumb-btn {
+      position: relative;
+      width: 100%;
+      height: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 0;
+      background: none;
+      border: 0;
+      border-radius: 6px;
+      cursor: zoom-in;
+    }
+    .modal-thumb-zoom {
+      position: absolute;
+      right: 8px;
+      bottom: 8px;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 4px 9px;
+      background: rgba(10, 10, 10, 0.88);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      border-radius: 3px;
+      color: #cfe0fb;
+      font-family: var(--font-technical);
+      font-size: 10.5px;
+      letter-spacing: 0.8px;
+      text-transform: uppercase;
+      transition: background 0.2s ease, border-color 0.2s ease;
+    }
+    .modal-thumb-btn:hover .modal-thumb-zoom,
+    .modal-thumb-btn:focus-visible .modal-thumb-zoom {
+      background: var(--blue-node);
+      border-color: var(--blue-line);
+      color: #ffffff;
+    }
+
+    /* Visor de imagen ampliada: capa por encima del popup */
+    .lightbox-overlay {
+      position: fixed;
+      inset: 0;
+      z-index: 1200;   /* por encima de la ficha técnica (1100) */
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      background: rgba(0, 0, 0, 0.92);
+      backdrop-filter: blur(8px);
+    }
+    .lightbox-overlay.open {
+      display: flex;
+      animation: modalFadeIn 0.25s ease-out;
+    }
+    .lightbox-frame {
+      position: relative;
+      display: inline-block;
+      line-height: 0;
+      max-width: 100%;
+      max-height: 100%;
+    }
+    .lightbox-frame img {
+      display: block;
+      width: auto;
+      height: auto;
+      max-width: min(94vw, 1100px);
+      max-height: calc(100vh - 40px);
+      object-fit: contain;
+      background: #0a0a0a;
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      border-radius: 6px;
+      box-shadow: 0 25px 60px rgba(0, 0, 0, 0.9);
+    }
+    /* Botón cerrar en la esquina superior derecha de la imagen */
+    .lightbox-close {
+      top: 10px;
+      right: 10px;
+      line-height: normal;
+      background: rgba(10, 10, 10, 0.85);
+    }
+    .lightbox-close:focus-visible { outline: 2px solid #ffffff; outline-offset: 2px; }
+
+
+
+    /* ==========================================================================
+       POPUP: secciones, tarjetas de personas, galerías, video y visor con navegación
+       ========================================================================== */
+    .modal-section {
+      margin-top: 26px;
+      padding-top: 20px;
+      border-top: 1px dashed rgba(255, 255, 255, 0.16);
+    }
+    .modal-section-title {
+      font-family: var(--font-headline);
+      font-size: 26px;
+      font-weight: 400;
+      letter-spacing: 1px;
+      line-height: 1.1;
+      color: #ffffff;
+      margin: 0 0 10px;
+    }
+    .modal-p {
+      font-family: var(--font-editorial);
+      font-size: 18px;
+      line-height: 1.5;
+      color: #e2e2dc;
+      margin: 0 0 12px;
+    }
+    .modal-desc p { margin: 0 0 12px; }
+    .modal-desc p:last-child { margin-bottom: 0; }
+
+    /* Obras por autor: cada autor con su color y su cabecera propia */
+    .author-bautista { --accent: var(--green-poster); }
+    .author-mozo { --accent: var(--red-poster); }
+    .modal-section.author-bautista, .modal-section.author-mozo { border-top: 3px solid var(--accent); }
+    .author-badge {
+      display: inline-block;
+      margin-bottom: 10px;
+      padding: 3px 10px;
+      border: 1px solid var(--accent);
+      border-radius: 3px;
+      background: rgba(255, 255, 255, 0.04);
+      font-family: var(--font-technical);
+      font-size: 10.5px;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      color: #ffffff;
+    }
+
+    /* Los Antonelli: tres tarjetas */
+    .people-grid { display: grid; gap: 12px; margin-top: 14px; }
+    .person-card {
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      border-left: 4px solid var(--accent, #8a8a82);
+      border-radius: 6px;
+      background: #0d0d0d;
+      padding: 12px 14px;
+    }
+    .person-viejo { --accent: #8a8a82; }
+    .person-bautista { --accent: var(--green-poster); }
+    .person-mozo { --accent: var(--red-poster); }
+    .person-name {
+      font-family: var(--font-headline);
+      font-size: 22px;
+      letter-spacing: 0.8px;
+      line-height: 1.1;
+      color: #ffffff;
+    }
+    .person-dates {
+      font-family: var(--font-technical);
+      font-size: 11px;
+      letter-spacing: 0.8px;
+      color: #9db8e6;
+      margin: 2px 0 8px;
+    }
+    .person-text { font-family: var(--font-editorial); font-size: 17px; line-height: 1.42; color: #dcdcd5; }
+    .person-cuba {
+      margin-top: 8px;
+      padding-top: 8px;
+      border-top: 1px dashed rgba(255, 255, 255, 0.14);
+      font-family: var(--font-editorial);
+      font-size: 17px;
+      line-height: 1.42;
+      color: #ececE6;
+    }
+    .person-cuba strong {
+      display: block;
+      margin-bottom: 2px;
+      font-family: var(--font-technical);
+      font-size: 10.5px;
+      font-weight: 500;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      color: var(--accent);
+    }
+
+    /* Galerías */
+    .gallery-group { margin-top: 20px; }
+    .gallery-group-title {
+      margin: 0 0 8px;
+      padding-left: 10px;
+      border-left: 3px solid var(--accent, #9db8e6);
+      font-family: var(--font-technical);
+      font-size: 11.5px;
+      font-weight: 500;
+      letter-spacing: 1.2px;
+      text-transform: uppercase;
+      color: #f1f1ec;
+    }
+    .gallery-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 10px; margin-top: 10px; }
+    .gallery-grid.gallery-single { grid-template-columns: minmax(150px, 260px); }
+    .gallery-item {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      padding: 0;
+      background: none;
+      border: 0;
+      color: inherit;
+      text-align: left;
+      cursor: zoom-in;
+    }
+    .gallery-item img {
+      display: block;
+      width: 100%;
+      height: auto;
+      aspect-ratio: 4 / 3;
+      object-fit: cover;
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      border-radius: 4px;
+      transition: border-color 0.2s ease, filter 0.2s ease;
+    }
+    .gallery-item:hover img, .gallery-item:focus-visible img { border-color: var(--accent, var(--blue-line)); filter: brightness(1.1); }
+    .gallery-caption { font-family: var(--font-editorial); font-size: 14.5px; line-height: 1.25; color: #bdbdb6; }
+
+    /* Espacio para video */
+    .video-slot {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      overflow: hidden;
+      background: #090909;
+      border: 1px dashed rgba(255, 255, 255, 0.24);
+      border-radius: 6px;
+      color: #8a8a82;
+    }
+    .video-slot.has-video { border-style: solid; border-color: rgba(255, 255, 255, 0.16); }
+    .video-slot video, .video-slot iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; background: #000; }
+    .video-slot-label { font-family: var(--font-technical); font-size: 11px; letter-spacing: 1.2px; text-transform: uppercase; }
+    .video-caption { margin-top: 8px; font-family: var(--font-editorial); font-size: 14.5px; color: #9a9a93; }
+
+    /* Visor ampliado con navegación y pie de foto (galerías) */
+    .lightbox-arrow {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      z-index: 3;
+      width: 44px;
+      height: 64px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: rgba(10, 10, 10, 0.82);
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      border-radius: 4px;
+      color: #ffffff;
+      font-size: 30px;
+      line-height: 1;
+      cursor: pointer;
+      transition: background 0.2s ease, border-color 0.2s ease;
+    }
+    .lightbox-prev { left: 10px; }
+    .lightbox-next { right: 10px; }
+    .lightbox-arrow:hover { background: var(--blue-node); border-color: var(--blue-line); }
+    .lightbox-arrow:focus-visible { outline: 2px solid #ffffff; outline-offset: 2px; }
+    .lightbox-arrow[hidden], .lightbox-caption[hidden] { display: none; }
+    .lightbox-caption {
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      padding: 38px 18px 14px;
+      text-align: left;
+      line-height: 1.35;
+      background: linear-gradient(to top, rgba(0, 0, 0, 0.93), rgba(0, 0, 0, 0));
+      border-radius: 0 0 6px 6px;
+    }
+    .lightbox-meta {
+      display: block;
+      margin-bottom: 3px;
+      font-family: var(--font-technical);
+      font-size: 10.5px;
+      letter-spacing: 1.1px;
+      text-transform: uppercase;
+      color: #9db8e6;
+    }
+    .lightbox-text { display: block; font-family: var(--font-editorial); font-size: 18px; color: #f1f1ec; }
+
+    @media (max-width: 480px) {
+      .gallery-grid { grid-template-columns: repeat(2, 1fr); }
+      .gallery-grid.gallery-single { grid-template-columns: minmax(0, 1fr); }
+      .modal-section-title { font-size: 23px; }
+      .lightbox-arrow { width: 36px; height: 54px; font-size: 26px; }
+    }
+
+    /* Museo Napoleónico: citas, listas de datos y cronología */
+    .author-palacio { --accent: var(--red-poster); }
+    .modal-section.author-palacio { border-top: 3px solid var(--accent); }
+    .person-ferrara { --accent: var(--red-poster); }
+    .modal-quote {
+      margin: 12px 0 4px;
+      padding: 10px 14px;
+      border-left: 3px solid var(--red-poster);
+      border-radius: 0 6px 6px 0;
+      background: #0d0d0d;
+    }
+    .modal-quote-text { display: block; font-family: var(--font-editorial); font-style: italic; font-size: 18px; line-height: 1.45; color: #f1f1ec; }
+    .modal-quote.is-inscription .modal-quote-text { font-family: var(--font-technical); font-style: normal; font-size: 12px; letter-spacing: 1px; }
+    .modal-quote-caption { display: block; margin-top: 4px; font-family: var(--font-editorial); font-size: 14.5px; color: #a9a9a2; }
+    .info-list-title { margin: 16px 0 8px; font-family: var(--font-technical); font-size: 11px; font-weight: 500; letter-spacing: 1.2px; text-transform: uppercase; color: #9db8e6; }
+    .info-list { display: grid; gap: 8px; margin: 10px 0 12px; }
+    .info-row {
+      display: grid;
+      grid-template-columns: 150px 1fr;
+      gap: 12px;
+      align-items: baseline;
+      padding: 8px 12px;
+      background: #0d0d0d;
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      border-radius: 6px;
+    }
+    .info-term { font-family: var(--font-technical); font-size: 11px; font-weight: 500; letter-spacing: 0.9px; text-transform: uppercase; color: #f1f1ec; }
+    .info-desc { font-family: var(--font-editorial); font-size: 17px; line-height: 1.4; color: #dcdcd5; }
+    .timeline-list { list-style: none; margin: 10px 0 0 6px; padding: 0 0 0 18px; border-left: 2px solid rgba(255, 255, 255, 0.18); }
+    .tl-item { position: relative; padding: 0 0 14px 14px; }
+    .tl-item::before { content: ''; position: absolute; left: -25px; top: 7px; width: 10px; height: 10px; border-radius: 50%; background: var(--red-poster); box-shadow: 0 0 0 3px #111; }
+    .tl-year { display: block; font-family: var(--font-headline); font-size: 22px; letter-spacing: 0.8px; line-height: 1.1; color: #ffffff; }
+    .tl-text { font-family: var(--font-editorial); font-size: 17px; line-height: 1.4; color: #dcdcd5; }
+    @media (max-width: 480px) { .info-row { grid-template-columns: 1fr; gap: 2px; } }
+
+    /* ISA: texto con figuras intercaladas, ficha técnica emergente, escuelas, referencias y enlaces */
+    .modal-subtitle { margin: 20px 0 8px; font-family: var(--font-headline); font-size: 21px; font-weight: 400; letter-spacing: 0.8px; line-height: 1.15; color: #ffffff; }
+    .p-lead { color: #ffffff; font-weight: 700; }
+    .person-porro { --accent: var(--green-poster); }
+    .person-garatti { --accent: var(--red-poster); }
+    .person-gottardi { --accent: #d8c690; }
+
+    .inline-figure { margin: 16px 0 18px; }
+    .figure-btn {
+      position: relative;
+      display: block;
+      width: 100%;
+      padding: 0;
+      background: #090909;
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      border-radius: 6px;
+      overflow: hidden;
+      cursor: pointer;
+      transition: border-color 0.2s ease;
+    }
+    .figure-btn img { display: block; width: 100%; height: auto; max-height: 460px; object-fit: contain; }
+    .figure-btn:hover, .figure-btn:focus-visible { border-color: var(--blue-line); }
+    .figure-badge {
+      position: absolute;
+      right: 8px;
+      bottom: 8px;
+      padding: 4px 9px;
+      background: rgba(10, 10, 10, 0.88);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      border-radius: 3px;
+      color: #cfe0fb;
+      font-family: var(--font-technical);
+      font-size: 10.5px;
+      letter-spacing: 0.8px;
+      text-transform: uppercase;
+      transition: background 0.2s ease, border-color 0.2s ease;
+    }
+    .figure-btn:hover .figure-badge, .figure-btn:focus-visible .figure-badge { background: var(--blue-node); border-color: var(--blue-line); color: #ffffff; }
+    .figure-caption { margin-top: 6px; font-family: var(--font-editorial); font-size: 15px; line-height: 1.3; color: #b4b4ad; }
+    .fig-num { font-family: var(--font-technical); font-size: 11px; font-weight: 500; letter-spacing: 0.8px; color: #9db8e6; text-transform: uppercase; }
+
+    .school-grid { display: grid; gap: 10px; margin-top: 10px; }
+    .school-card { padding: 12px 14px; background: #0d0d0d; border: 1px solid rgba(255, 255, 255, 0.1); border-left: 4px solid var(--accent, #8a8a82); border-radius: 6px; }
+    .school-card.nac-cuba { --accent: var(--green-poster); }
+    .school-card.nac-italia { --accent: var(--red-poster); }
+    .school-name { font-family: var(--font-headline); font-size: 22px; letter-spacing: 0.8px; line-height: 1.1; color: #ffffff; }
+    .school-meta { margin: 3px 0 6px; font-family: var(--font-technical); font-size: 11px; letter-spacing: 0.8px; text-transform: uppercase; color: #9db8e6; }
+    .school-text { font-family: var(--font-editorial); font-size: 17px; line-height: 1.4; color: #dcdcd5; }
+
+    .refs-list { margin: 10px 0 0 22px; padding: 0; }
+    .refs-list li { margin-bottom: 12px; font-family: var(--font-editorial); font-size: 17px; line-height: 1.4; color: #dcdcd5; }
+    .refs-note { display: block; margin-top: 2px; font-size: 15px; color: #a9a9a2; }
+
+    .link-cards { display: grid; gap: 10px; margin-top: 10px; }
+    .link-card {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+      padding: 14px 16px;
+      background: #0d0d0d;
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      border-left: 4px solid var(--red-poster);
+      border-radius: 6px;
+      color: inherit;
+      text-decoration: none;
+      transition: background 0.2s ease, border-color 0.2s ease;
+    }
+    .link-card:hover, .link-card:focus-visible { background: #151515; border-color: var(--red-poster); }
+    .link-card-kicker { font-family: var(--font-technical); font-size: 10.5px; letter-spacing: 1.1px; text-transform: uppercase; color: #9db8e6; }
+    .link-card-title { font-family: var(--font-headline); font-size: 23px; letter-spacing: 0.8px; line-height: 1.1; color: #ffffff; }
+    .link-card-cta { font-family: var(--font-technical); font-size: 11px; letter-spacing: 0.9px; text-transform: uppercase; color: #cfe0fb; }
+
+    /* Ficha técnica de una imagen (se abre sobre el popup) */
+    .ficha-overlay {
+      position: fixed;
+      inset: 0;
+      z-index: 1100;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      background: rgba(0, 0, 0, 0.92);
+      backdrop-filter: blur(8px);
+    }
+    .ficha-overlay.open { display: flex; animation: modalFadeIn 0.25s ease-out; }
+    .ficha-card {
+      position: relative;
+      width: min(94vw, 940px);
+      max-height: calc(100vh - 40px);
+      overflow-y: auto;
+      display: grid;
+      grid-template-columns: 1.15fr 1fr;
+      background: #111111;
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      border-radius: 8px;
+      box-shadow: 0 25px 60px rgba(0, 0, 0, 0.9);
+    }
+    .ficha-media { display: flex; align-items: center; justify-content: center; padding: 12px; background: #090909; }
+    .ficha-zoom { position: relative; display: block; max-width: 100%; padding: 0; background: none; border: 0; cursor: zoom-in; line-height: 0; }
+    .ficha-zoom:focus-visible { outline: 2px solid #ffffff; outline-offset: 2px; }
+    .ficha-zoom .figure-badge { transition: background 0.2s ease, border-color 0.2s ease; }
+    .ficha-zoom:hover .figure-badge, .ficha-zoom:focus-visible .figure-badge { background: var(--blue-node); border-color: var(--blue-line); color: #ffffff; }
+    .ficha-media img { display: block; max-width: 100%; max-height: calc(100vh - 70px); width: auto; height: auto; object-fit: contain; }
+    .ficha-body { padding: 52px 22px 24px; }
+    .ficha-kicker { display: block; margin-bottom: 6px; font-family: var(--font-technical); font-size: 10.5px; letter-spacing: 1.2px; text-transform: uppercase; color: #9db8e6; }
+    .ficha-title { margin: 0 0 14px; font-family: var(--font-headline); font-size: 24px; font-weight: 400; letter-spacing: 0.8px; line-height: 1.15; color: #ffffff; }
+    .ficha-list { margin: 0; }
+    .ficha-row { padding: 8px 0; border-top: 1px dashed rgba(255, 255, 255, 0.14); }
+    .ficha-row dt { font-family: var(--font-technical); font-size: 10.5px; font-weight: 500; letter-spacing: 1px; text-transform: uppercase; color: #8a8a82; }
+    .ficha-row dd { margin: 2px 0 0; font-family: var(--font-editorial); font-size: 17px; line-height: 1.35; color: #ececE6; }
+    .ficha-row dd.is-pending { color: #77776f; font-style: italic; }
+    .ficha-close { top: 12px; right: 12px; z-index: 2; background: rgba(10, 10, 10, 0.85); }
+    .ficha-close:focus-visible { outline: 2px solid #ffffff; outline-offset: 2px; }
+    @media (max-width: 760px) {
+      .ficha-card { grid-template-columns: 1fr; }
+      .ficha-body { padding: 18px 18px 22px; }
+      .ficha-media img { max-height: 52vh; }
+    }
+
+  </style>
+</head>
+<body>
+
+  <!-- NOTA: el texto de la ficha del ISA es un BORRADOR por verificar.
+       Datos de galería, fuentes y video del Morro: ver el bloque workData al final del archivo. -->
+  <main class="poster-container" id="posterRoot">
+    <div class="screenprint-grain"></div>
+
+    <!-- FRANJA 1 · FORTALEZA -->
+    <section class="band band-1" aria-label="Fortaleza: El Morro">
+      <header class="poster-head">
+        <h1 class="poster-title"><span class="t1">Geografías</span><span class="t2">Compartidas</span></h1>
+      </header>
+      <div class="band-body">
+        <div class="hero-text">
+          <p class="hero-subtitle">Presencias italianas en la<br>evolución arquitectónica<br>de La Habana.</p>
+          <div class="hero-rule" aria-hidden="true"></div>
+          <h2 class="hero-heading">Fortaleza, Palacio y Utopía</h2>
+          <p class="hero-para">Tres expresiones arquitectónicas<br>unidas por una misma<br>herencia cultural.</p>
+        </div>
+        <div class="band-stage">
+          <div class="band-disc" aria-hidden="true"></div>
+          <div class="band-work sculpture-item" data-sculpture="morro" data-label="El Morro" style="--tip-x:70%; --img-l:1.2%; --img-w:97.9%" role="button" tabindex="0" aria-label="Ver ficha: El Morro" onclick="openModal('morro')">
+          <img class="band-img" src="assets/img/el-morro.webp" width="1920" height="808" alt="El Morro: el castillo y su faro a la entrada de la bahía de La Habana" decoding="async">
+        </div>
+        </div>
+      </div>
+    </section>
+    <div class="band-rule rule-green" aria-hidden="true"></div>
+
+    <!-- FRANJA 2 · PALACIO -->
+    <section class="band band-2" aria-label="Palacio: Museo Napoleónico">
+      <div class="band-stage">
+        <div class="band-disc" aria-hidden="true"></div>
+        <div class="band-work sculpture-item" data-sculpture="napoleonico" data-label="Museo Napoleónico" style="--tip-x:46%; --img-l:0.2%; --img-w:92.7%" role="button" tabindex="0" aria-label="Ver ficha: Museo Napoleónico" onclick="openModal('napoleonico')">
+          <img class="band-img" src="assets/img/museo-napoleonico.webp" width="1920" height="882" alt="Museo Napoleónico: palacio de estilo renacentista florentino con torre" decoding="async">
+        </div>
+      </div>
+    </section>
+    <div class="band-rule rule-red" aria-hidden="true"></div>
+
+    <!-- FRANJA 3 · UTOPÍA -->
+    <section class="band band-3" aria-label="Utopía: ISA">
+      <div class="band-stage">
+        <div class="band-disc" aria-hidden="true"></div>
+        <div class="band-work sculpture-item" data-sculpture="isa" data-label="ISA" style="--tip-x:62%; --img-l:0%; --img-w:100%" role="button" tabindex="0" aria-label="Ver ficha: ISA" onclick="openModal('isa')">
+          <img class="band-img" src="assets/img/isa.webp" width="1920" height="618" alt="ISA: cúpulas de ladrillo y bóvedas de las Escuelas Nacionales de Arte" decoding="async">
+        </div>
+      </div>
+    </section>
+
+    <footer class="poster-footer">
+      <div class="footer-row">
+        <span class="line" aria-hidden="true"></span>
+        <blockquote class="footer-quote">“La ciudad es también un archivo de encuentros entre naciones.”</blockquote>
+        <span class="line" aria-hidden="true"></span>
+      </div>
+      <p class="header-hint">Pulsa un edificio para ver su historia</p>
+    </footer>
+  </main>
+
+  <!-- POPUP DE FICHA -->
+  <div class="modal-overlay" id="detailModal" onclick="closeModalOnBackdrop(event)">
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button type="button" class="modal-close-btn" id="modalCloseBtn" onclick="closeModal()">✕ CERRAR</button>
+      <span class="modal-year-pill" id="modalYear"></span>
+      <h3 class="modal-sculpture-title" id="modalTitle"></h3>
+      <p class="modal-sculptor" id="modalSculptor"></p>
+
+      <div class="modal-thumb" id="modalThumbWrap">
+        <button type="button" class="modal-thumb-btn" id="modalThumbBtn" onclick="openLightbox()" aria-label="Ampliar imagen del edificio" title="Ampliar imagen">
+          <img id="modalThumb" alt="">
+          <span class="modal-thumb-zoom" aria-hidden="true">
+            <svg width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="5" cy="5" r="3.6"/><path d="M7.8 7.8 11 11M5 3.4v3.2M3.4 5h3.2"/></svg>
+            Ampliar
+          </span>
+        </button>
+      </div>
+
+      <div class="modal-body-text modal-desc" id="modalDescription"></div>
+      <div class="modal-specs-grid" id="modalSpecs"></div>
+
+      <div id="modalSections"></div>
+
+      <div class="modal-nav">
+        <button type="button" class="modal-nav-btn" id="modalPrev" onclick="modalStep(-1)" aria-label="Edificio anterior">← Anterior</button>
+        <span class="modal-nav-label" id="modalNavLabel" aria-live="polite"></span>
+        <button type="button" class="modal-nav-btn" id="modalNext" onclick="modalStep(1)" aria-label="Edificio siguiente">Siguiente →</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- VISOR DE IMAGEN AMPLIADA (sobre el popup; con navegación y pie de foto en las galerías) -->
+  <div class="lightbox-overlay" id="imageLightbox" role="dialog" aria-modal="true" aria-label="Imagen ampliada" onclick="closeLightboxOnBackdrop(event)">
+    <div class="lightbox-frame">
+      <img id="lightboxImg" alt="">
+      <button type="button" class="modal-close-btn lightbox-close" id="lightboxCloseBtn" onclick="closeLightbox()">✕ CERRAR</button>
+      <button type="button" class="lightbox-arrow lightbox-prev" id="lightboxPrev" onclick="lightboxStep(-1)" aria-label="Foto anterior" hidden>‹</button>
+      <button type="button" class="lightbox-arrow lightbox-next" id="lightboxNext" onclick="lightboxStep(1)" aria-label="Foto siguiente" hidden>›</button>
+      <div class="lightbox-caption" id="lightboxCaption" hidden>
+        <span class="lightbox-meta" id="lightboxMeta"></span>
+        <span class="lightbox-text" id="lightboxText"></span>
+      </div>
+    </div>
+  </div>
+
+  <!-- FICHA TÉCNICA DE UNA IMAGEN (sobre el popup del edificio) -->
+  <div class="ficha-overlay" id="fichaOverlay" role="dialog" aria-modal="true" aria-labelledby="fichaTitle" onclick="closeFichaOnBackdrop(event)">
+    <div class="ficha-card">
+      <button type="button" class="modal-close-btn ficha-close" id="fichaCloseBtn" onclick="closeFicha()">✕ CERRAR</button>
+      <div class="ficha-media"><button type="button" class="ficha-zoom" onclick="openFichaImage()" aria-label="Ampliar imagen"><img id="fichaImg" alt=""><span class="figure-badge">Ampliar</span></button></div>
+      <div class="ficha-body">
+        <span class="ficha-kicker" id="fichaKicker"></span>
+        <h3 class="ficha-title" id="fichaTitle"></h3>
+        <dl class="ficha-list" id="fichaList"></dl>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const workData = {
+ "morro": {
+  "title": "Castillo de los Tres Reyes del Morro",
+  "year": "Siglos XVI–XVII",
+  "band": "Fortaleza",
+  "sub": "Bautista Antonelli · Entrada de la bahía de La Habana",
+  "desc": "Custodio de la entrada de la bahía de La Habana, el Castillo de los Tres Reyes del Morro es una de las dos obras cumbre que el ingeniero militar italiano Bautista Antonelli proyectó para la villa, junto al Castillo de San Salvador de la Punta.\n\nEn 1586, Felipe II lo nombró para examinar las costas de América y diseñar los fuertes y castillos necesarios para defenderlas. Su plan, fuertemente influido por la escuela italiana y por maestros de la fortificación abaluartada como Vespasiano Gonzaga, dio forma al primer sistema defensivo de la Corona española en el Nuevo Mundo, concebido para proteger los puertos y la Flota de Indias del constante acoso de piratas y corsarios.\n\nSu huella en La Habana va más allá de las fortalezas: también rectificó y terminó la Zanja Real, el acueducto que llevó el agua a la ciudad en 1592.",
+  "specs": [
+   "Fortificación abaluartada de escuela italiana",
+   "Por completar",
+   "Bautista Antonelli (1547–1616), ingeniero militar",
+   "Defensa de la bahía dentro del primer sistema defensivo de la Corona española en el Nuevo Mundo"
+  ],
+  "img": "assets/img/el-morro.webp",
+  "alt": "El Morro: el castillo y su faro a la entrada de la bahía de La Habana",
+  "sections": [
+   {
+    "type": "people",
+    "heading": "Los Antonelli: tres generaciones, tres figuras",
+    "intro": "La dinastía de los Antonelli, originaria de Gatteo (Italia), legó a la Corona española algunos de los proyectos de ingeniería militar e hidráulica más ambiciosos de los siglos XVI y XVII. Los relatos tradicionales suelen confundirlos bajo un mismo nombre, pero en la historia de Cuba se distinguen tres figuras de tres generaciones.",
+    "items": [
+     {
+      "tag": "viejo",
+      "name": "Juan Bautista Antonelli «El Viejo»",
+      "dates": "c. 1527–1588",
+      "text": "Hermano mayor y primero de la familia al servicio de la Corona, bajo Carlos I y Felipe II. Trabajó casi siempre en Europa y el norte de África; destacó como ingeniero militar e hidráulico y proyectó hacer navegable el río Tajo entre Toledo y Lisboa.",
+      "cuba": "Ninguna. Jamás cruzó el Atlántico y murió en Toledo en 1588, antes de que se concluyera la Zanja Real; su supuesta participación en las obras de La Habana es una confusión histórica."
+     },
+     {
+      "tag": "bautista",
+      "name": "Bautista Antonelli",
+      "dates": "1547–1616",
+      "text": "Hermano menor de «El Viejo» y padre de «El Mozo». Es considerado el ingeniero militar más célebre del Caribe español y el verdadero artífice de La Habana.",
+      "cuba": "Proyectó el Castillo de los Tres Reyes del Morro y el Castillo de San Salvador de la Punta, y terminó la Zanja Real."
+     },
+     {
+      "tag": "mozo",
+      "name": "Juan Bautista Antonelli «El Mozo»",
+      "dates": "1585–1649",
+      "text": "Único hijo de Bautista y el único de la saga nacido en España (Madrid). Trabajó con su primo Cristóbal de Roda Antonelli en el Caribe y regresó a Cuba en la década de 1630 como Ingeniero Militar de Indias.",
+      "cuba": "Diseñó y construyó los torreones de La Chorrera y de Cojímar. En 1639 cobró de la Corona una parte de la deuda que el Ayuntamiento mantenía con su difunto padre por la Zanja Real."
+     }
+    ]
+   },
+   {
+    "type": "author",
+    "author": "bautista",
+    "short": "Bautista Antonelli",
+    "badge": "Bautista Antonelli · 1547–1616",
+    "heading": "Obras de Bautista Antonelli",
+    "paragraphs": [
+     "Antonelli diseñó el gran sistema de fortificaciones abaluartadas del Nuevo Mundo. En La Habana, sus obras cumbre fueron el Castillo de los Tres Reyes del Morro y el Castillo de San Salvador de la Punta. Fuera de Cuba proyectó el Castillo de San Felipe del Morro en San Juan, las fortificaciones de Cartagena de Indias, las defensas de Panamá, Nombre de Dios y el río Chagres, las de Portobelo, y proyectos para Santo Domingo, Santa Marta, Veracruz y la Florida."
+    ],
+    "groups": [
+     {
+      "title": "Castillo de los Tres Reyes del Morro",
+      "images": [
+       {
+        "thumb": "assets/img/galeria/miniaturas/morro-faro-canones.webp",
+        "full": "assets/img/galeria/grandes/morro-faro-canones.webp",
+        "caption": "El Morro y su faro, con piezas de artillería en primer plano.",
+        "alt": "El Morro y su faro, con piezas de artillería en primer plano.",
+        "source": ""
+       },
+       {
+        "thumb": "assets/img/galeria/miniaturas/morro-vista-aerea.webp",
+        "full": "assets/img/galeria/grandes/morro-vista-aerea.webp",
+        "caption": "Vista aérea del Castillo de los Tres Reyes del Morro.",
+        "alt": "Vista aérea del Castillo de los Tres Reyes del Morro.",
+        "source": ""
+       },
+       {
+        "thumb": "assets/img/galeria/miniaturas/morro-desde-el-mar.webp",
+        "full": "assets/img/galeria/grandes/morro-desde-el-mar.webp",
+        "caption": "El Morro y su faro vistos desde el mar.",
+        "alt": "El Morro y su faro vistos desde el mar.",
+        "source": ""
+       }
+      ]
+     },
+     {
+      "title": "Castillo de San Salvador de la Punta",
+      "images": [
+       {
+        "thumb": "assets/img/galeria/miniaturas/punta-garita-canones.webp",
+        "full": "assets/img/galeria/grandes/punta-garita-canones.webp",
+        "caption": "Castillo de San Salvador de la Punta: garita y muralla, con cañones.",
+        "alt": "Castillo de San Salvador de la Punta: garita y muralla, con cañones.",
+        "source": ""
+       },
+       {
+        "thumb": "assets/img/galeria/miniaturas/punta-baluarte.webp",
+        "full": "assets/img/galeria/grandes/punta-baluarte.webp",
+        "caption": "Castillo de San Salvador de la Punta: baluarte y garita.",
+        "alt": "Castillo de San Salvador de la Punta: baluarte y garita.",
+        "source": ""
+       },
+       {
+        "thumb": "assets/img/galeria/miniaturas/punta-muralla.webp",
+        "full": "assets/img/galeria/grandes/punta-muralla.webp",
+        "caption": "Castillo de San Salvador de la Punta: lienzo de muralla y garitas.",
+        "alt": "Castillo de San Salvador de la Punta: lienzo de muralla y garitas.",
+        "source": ""
+       }
+      ]
+     },
+     {
+      "title": "Zanja Real, terminada en 1592",
+      "paragraphs": [
+       "La Zanja Real, iniciada en 1566 por el maestro mayor Francisco de Calona, fue el primer acueducto de La Habana y de toda Hispanoamérica. Antonelli asumió su dirección formal en 1591, a petición del gobernador Juan de Tejeda: rectificó los errores de nivelación del trazado y reconstruyó la presa de El Husillo. El agua llegó a la Plaza de San Francisco en 1591 y al Callejón del Chorro, junto a la Plaza de la Catedral, en 1592. Antonelli se marchó en 1594 sin cobrar sus honorarios, por disputas con el Cabildo.",
+       "Impulsada solo por la gravedad, el agua recorría unos 11 a 13 kilómetros (dos leguas) desde la represa de El Husillo, en el río Almendares, por San Antonio Chiquito y la loma del Príncipe, la actual Calzada de Zapata, la Quinta de los Molinos y la calle Zanja, hasta entrar en la ciudad amurallada por la Puerta de Monserrate y repartirse por los ramales de La Habana Vieja.",
+       "Hoy sobreviven la calle Zanja, el Callejón del Chorro con la tarja de 1592 (San Ignacio n.º 68), vestigios de El Husillo y la expresión popular «El Cerro tiene la llave»."
+      ],
+      "images": [
+       {
+        "thumb": "assets/img/galeria/miniaturas/zanja-husillo-represa.webp",
+        "full": "assets/img/galeria/grandes/zanja-husillo-represa.webp",
+        "caption": "El Husillo, represa de captación de la Zanja Real en el río Almendares (fotografía antigua).",
+        "alt": "El Husillo, represa de captación de la Zanja Real en el río Almendares (fotografía antigua).",
+        "source": ""
+       },
+       {
+        "thumb": "assets/img/galeria/miniaturas/zanja-husillo-compuertas.webp",
+        "full": "assets/img/galeria/grandes/zanja-husillo-compuertas.webp",
+        "caption": "Construcción de El Husillo sobre el canal de la Zanja Real (fotografía de archivo).",
+        "alt": "Construcción de El Husillo sobre el canal de la Zanja Real (fotografía de archivo).",
+        "source": ""
+       },
+       {
+        "thumb": "assets/img/galeria/miniaturas/zanja-cerro-atocha.webp",
+        "full": "assets/img/galeria/grandes/zanja-cerro-atocha.webp",
+        "caption": "La Zanja Real entre Atocha y la Calzada del Cerro.",
+        "alt": "La Zanja Real entre Atocha y la Calzada del Cerro.",
+        "source": ""
+       },
+       {
+        "thumb": "assets/img/galeria/miniaturas/zanja-entubamiento-1946.webp",
+        "full": "assets/img/galeria/grandes/zanja-entubamiento-1946.webp",
+        "caption": "Entubamiento de la Zanja Real en la Quinta de los Molinos, 1946 (Ministerio de Obras Públicas).",
+        "alt": "Entubamiento de la Zanja Real en la Quinta de los Molinos, 1946 (Ministerio de Obras Públicas).",
+        "source": ""
+       },
+       {
+        "thumb": "assets/img/galeria/miniaturas/zanja-quinta-integridad.webp",
+        "full": "assets/img/galeria/grandes/zanja-quinta-integridad.webp",
+        "caption": "Viviendas a orillas de la Zanja Real, en la antigua quinta «La Integridad».",
+        "alt": "Viviendas a orillas de la Zanja Real, en la antigua quinta «La Integridad».",
+        "source": ""
+       },
+       {
+        "thumb": "assets/img/galeria/miniaturas/zanja-panel-recorrido.webp",
+        "full": "assets/img/galeria/grandes/zanja-panel-recorrido.webp",
+        "caption": "Panel de la Oficina del Historiador de la Ciudad con el recorrido de la Zanja Real.",
+        "alt": "Panel de la Oficina del Historiador de la Ciudad con el recorrido de la Zanja Real.",
+        "source": ""
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "type": "author",
+    "author": "mozo",
+    "short": "El Mozo",
+    "badge": "Juan Bautista Antonelli «El Mozo» · 1585–1649",
+    "heading": "Obras de Juan Bautista Antonelli «El Mozo»",
+    "paragraphs": [
+     "Su legado principal en la isla es el diseño y la construcción de las fortalezas costeras del Torreón de La Chorrera, en la desembocadura del río Almendares, y de su «hermano», el Torreón de Cojímar, concebidos para proteger las fuentes de abasto de agua de la ciudad ante los ataques piratas."
+    ],
+    "groups": [
+     {
+      "title": "Torreón de La Chorrera",
+      "images": [
+       {
+        "thumb": "assets/img/galeria/miniaturas/torreon-la-chorrera.webp",
+        "full": "assets/img/galeria/grandes/torreon-la-chorrera.webp",
+        "caption": "Torreón de La Chorrera, en la desembocadura del río Almendares.",
+        "alt": "Torreón de La Chorrera, en la desembocadura del río Almendares.",
+        "source": ""
+       }
+      ]
+     },
+     {
+      "title": "Torreón de Cojímar",
+      "images": [
+       {
+        "thumb": "assets/img/galeria/miniaturas/torreon-cojimar.webp",
+        "full": "assets/img/galeria/grandes/torreon-cojimar.webp",
+        "caption": "Torreón de Cojímar.",
+        "alt": "Torreón de Cojímar.",
+        "source": ""
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "type": "video",
+    "heading": "Video",
+    "caption": "Espacio reservado para el video del Castillo de los Tres Reyes del Morro y los Antonelli.",
+    "src": "assets/video/antonelli.mp4",
+    "url": "",
+    "poster": ""
+   }
+  ]
+ },
+ "napoleonico": {
+  "title": "La Dolce Dimora (Museo Napoleónico)",
+  "year": "1926–1929",
+  "band": "Palacio",
+  "sub": "Govantes y Cabarrocas · San Miguel n.º 1159, El Vedado",
+  "desc": "En la esquina de las calles San Miguel, Ronda y Mazón, al pie de la colina universitaria, se alza una de las residencias más singulares de La Habana republicana. Concebida como La Dolce Dimora —«La Dulce Morada»—, une la tradición palaciega del Renacimiento italiano con el eclecticismo habanero de las primeras décadas del siglo XX.\n\nSu promotor fue Orestes Ferrara y Marino (1876–1972), napolitano y coronel del Ejército Libertador cubano; su proyectista, el estudio Govantes y Cabarrocas. Las obras se extendieron de 1926 a 1929, y la propia piedra conserva la fecha de culminación: 1928.\n\nDesde 1961 es la sede del Museo Napoleónico de La Habana. Su volumetría sobria impone un acento de clasicismo mediterráneo en medio del paisaje caribeño.",
+  "specs": [
+   "Eclecticismo republicano con inspiración en el palazzo florentino del siglo XVI",
+   "Piedra de Jaimanitas; cedro y caoba cubanos; mármol italiano; hierro forjado y vitrales",
+   "Govantes y Cabarrocas (Evelio Govantes Fuertes y Félix Cabarrocas Ayala); promotor: Orestes Ferrara",
+   "Huella italiana en El Vedado y casa de una de las colecciones napoleónicas más completas fuera de Francia"
+  ],
+  "img": "assets/img/museo-napoleonico.webp",
+  "alt": "Museo Napoleónico: palacio de estilo renacentista florentino con torre",
+  "sections": [
+   {
+    "type": "people",
+    "heading": "Orestes Ferrara: del Risorgimento a la manigua",
+    "intro": "La Dolce Dimora está ligada al perfil de su promotor. Erigir un palacio florentino en El Vedado respondió al deseo de plasmar de forma perdurable sus raíces napolitanas en la tierra a la que consagró su vida pública.",
+    "items": [
+     {
+      "tag": "ferrara",
+      "name": "Orestes Ferrara y Marino",
+      "dates": "1876–1972",
+      "text": "Nacido en Nápoles, creció con los ideales de libertad y unificación republicana del Risorgimento. Devoto del ideario garibaldino y fascinado por la causa cubana, se incorporó a las fuerzas mambisas: en mayo de 1897, con veinte años, zarpó de Tampa a bordo del vapor Dauntless y desembarcó por la costa de Camagüey. Combatió en la toma de Las Tunas y en Arroyo Blanco, y alcanzó el grado de coronel.",
+      "noteLabel": "Vida pública en La Habana",
+      "cuba": "Tras la instauración de la República en 1902 fijó su residencia en La Habana. Presidió la Cámara de Representantes, representó a Cuba ante el gobierno de los Estados Unidos entre 1926 y 1932 y fue Secretario de Estado en la administración de Gerardo Machado. Fundó la revista La Reforma Social y el diario El Heraldo de Cuba, firmó la Constitución de 1940 y fue delegado cubano ante la UNESCO."
+     }
+    ],
+    "quote": {
+     "text": "«La figura de Ferrara sintetiza la vertiente humana y apasionada del apoyo italiano a las gestas emancipadoras de Cuba».",
+     "caption": ""
+    }
+   },
+   {
+    "type": "text",
+    "heading": "El proyecto de Govantes y Cabarrocas",
+    "paragraphs": [
+     "Ferrara acudió a la firma más relevante de la época republicana: el estudio de Evelio Govantes Fuertes, arquitecto e ingeniero civil, y Félix Cabarrocas Ayala, arquitecto y dibujante. Miembros de la Academia Nacional de Artes y Letras, son también autores de la Biblioteca Nacional José Martí y del Palacio de Bellas Artes.",
+     "En lugar de las villas neoclásicas de pórticos abalaustrados y columnatas corintias, tomaron como modelo los palazzi urbanos de la Florencia renacentista del siglo XVI. El resultado es un volumen compacto de cuatro niveles, con paramentos de almohadillado progresivo, vanos de severa geometría y una cornisa clásica que remata el conjunto: una cualidad de fortaleza señorial, suavizada por el ritmo regular de sus ventanas."
+    ],
+    "quote": {
+     "text": "GOVANTES Y CABARROCAS // ARQUITECTOS // MCMXXVIII",
+     "caption": "Inscripción en el sillar inferior derecho de la fachada principal."
+    }
+   },
+   {
+    "type": "text",
+    "heading": "Materiales y clima tropical",
+    "paragraphs": [
+     "El exterior está revestido por completo con piedra de Jaimanitas, una roca coralífera de las canteras de la región occidental de Cuba: su superficie porosa difracta la intensa luz caribeña y resiste el ambiente salino. En el interior se combinan:"
+    ],
+    "list": [
+     {
+      "term": "Maderas preciosas",
+      "text": "Cedro y caoba cubanos en puertas, vanos arqueados, techumbres y paneles, trabajados por ebanistas locales."
+     },
+     {
+      "term": "Mármol italiano",
+      "text": "En la escalera principal y en las áreas protocolares de recepción."
+     },
+     {
+      "term": "Hierro forjado",
+      "text": "Herrajes, verjas y balconadas según patrones mediterráneos."
+     },
+     {
+      "term": "Vitrales",
+      "text": "Cristaleras emplomadas de importación que filtran la luz hacia el patio interior."
+     }
+    ],
+    "after": [
+     "Las cuatro plantas, de altos puntales, favorecen la estratificación térmica del aire, y los vanos cruzados aprovechan las brisas del Golfo para refrescar los salones en los meses de más calor."
+    ]
+   },
+   {
+    "type": "text",
+    "heading": "De residencia a museo",
+    "paragraphs": [
+     "Tras el triunfo revolucionario de 1959 y la marcha definitiva de Ferrara a Italia, el palacete pasó a custodia del Estado y recibió la colección napoleónica reunida por el magnate azucarero Julio Lobo Olavarría: miles de piezas adquiridas en casas de subastas de Europa y las Américas, declaradas Patrimonio Nacional en 1960. El Museo Napoleónico se inauguró el 1 de diciembre de 1961, con un discurso de Alejo Carpentier."
+    ],
+    "listTitle": "Piezas relevantes",
+    "list": [
+     {
+      "term": "Escultura",
+      "text": "Napoleón como cónsul, de Antonio Canova."
+     },
+     {
+      "term": "Reliquia mortuoria",
+      "text": "Mascarilla de yeso tomada por su médico personal, el Dr. Francesco Antommarchi."
+     },
+     {
+      "term": "Armamento",
+      "text": "Pistolas de duelo de la campaña de Rusia (1812) y sable turco de Joachim Murat."
+     },
+     {
+      "term": "Artes decorativas",
+      "text": "Lámpara de bronce dorado regalada a la emperatriz Josefina y vajillas imperiales."
+     },
+     {
+      "term": "Biblioteca",
+      "text": "Libros raros en francés, inglés y español sobre el Imperio francés."
+     }
+    ]
+   },
+   {
+    "type": "text",
+    "heading": "La restauración",
+    "paragraphs": [
+     "La humedad marina y el desgaste estructural exigieron una intervención profunda de la Oficina del Historiador de la Ciudad de La Habana: consolidó los muros de piedra de Jaimanitas, restauró las carpinterías de caoba y cedro, limpió vitrales y mármoles y modernizó la iluminación y la seguridad. La mansión reabrió el 29 de marzo de 2011 y recibió entonces una donación de objetos históricos de la princesa Napoléon, Alix de Foresta."
+    ]
+   },
+   {
+    "type": "timeline",
+    "heading": "Cronología",
+    "items": [
+     {
+      "year": "1926–1929",
+      "text": "Se levanta la mansión según el proyecto de Govantes y Cabarrocas."
+     },
+     {
+      "year": "1928",
+      "text": "Fecha tallada en la piedra de la fachada principal."
+     },
+     {
+      "year": "1959",
+      "text": "Tras el triunfo revolucionario, Ferrara parte a Italia y el Estado custodia el palacete."
+     },
+     {
+      "year": "1960",
+      "text": "La colección de Julio Lobo es declarada Patrimonio Nacional."
+     },
+     {
+      "year": "1 dic. 1961",
+      "text": "Se inaugura el Museo Napoleónico, con un discurso de Alejo Carpentier."
+     },
+     {
+      "year": "29 mar. 2011",
+      "text": "Reabre restaurado por la Oficina del Historiador."
+     }
+    ]
+   },
+   {
+    "type": "text",
+    "heading": "Síntesis patrimonial",
+    "paragraphs": [
+     "La Dolce Dimora reúne tres valores fundamentales:"
+    ],
+    "list": [
+     {
+      "term": "Arquitectónico e histórico",
+      "text": "Es una de las escasas mansiones del Vedado que recrea de forma integral el palazzo florentino del siglo XVI, y muestra la maestría del estudio Govantes y Cabarrocas."
+     },
+     {
+      "term": "Testimonial y biográfico",
+      "text": "Es la huella material de Orestes Ferrara, que tendió un puente entre las luchas garibaldinas, la independencia cubana y la vida pública republicana."
+     },
+     {
+      "term": "Museológico e internacional",
+      "text": "Conserva una de las colecciones napoleónicas más completas del mundo fuera de Francia, preservada como Patrimonio Nacional."
+     }
+    ],
+    "after": [
+     "Es, en suma, el sueño arquitectónico de un napolitano garibaldino que enriqueció el paisaje del Vedado y que hoy custodia la memoria artística europea en el Caribe."
+    ]
+   },
+   {
+    "type": "gallery",
+    "author": "palacio",
+    "short": "Museo Napoleónico",
+    "heading": "Galería",
+    "groups": [
+     {
+      "title": "El palacio",
+      "images": [
+       {
+        "thumb": "assets/img/galeria/miniaturas/napoleonico-fachada-dolce-dimora.webp",
+        "full": "assets/img/galeria/grandes/napoleonico-fachada-dolce-dimora.webp",
+        "caption": "Fachada principal, con el nombre «Dolce Dimora» sobre el vano de entrada.",
+        "alt": "Fachada principal, con el nombre «Dolce Dimora» sobre el vano de entrada.",
+        "source": ""
+       },
+       {
+        "thumb": "assets/img/galeria/miniaturas/napoleonico-fachada-jardin.webp",
+        "full": "assets/img/galeria/grandes/napoleonico-fachada-jardin.webp",
+        "caption": "Fachada posterior, con sus logias, vista desde el jardín.",
+        "alt": "Fachada posterior, con sus logias, vista desde el jardín.",
+        "source": ""
+       },
+       {
+        "thumb": "assets/img/galeria/miniaturas/napoleonico-jardin-fuente.webp",
+        "full": "assets/img/galeria/grandes/napoleonico-jardin-fuente.webp",
+        "caption": "La mansión vista desde el jardín, con la fuente en primer plano.",
+        "alt": "La mansión vista desde el jardín, con la fuente en primer plano.",
+        "source": ""
+       }
+      ]
+     },
+     {
+      "title": "Interiores",
+      "images": [
+       {
+        "thumb": "assets/img/galeria/miniaturas/napoleonico-gran-salon.webp",
+        "full": "assets/img/galeria/grandes/napoleonico-gran-salon.webp",
+        "caption": "Gran salón, con balcón de hierro forjado, vitrales y vitrinas.",
+        "alt": "Gran salón, con balcón de hierro forjado, vitrales y vitrinas.",
+        "source": ""
+       },
+       {
+        "thumb": "assets/img/galeria/miniaturas/napoleonico-salon-vitrales.webp",
+        "full": "assets/img/galeria/grandes/napoleonico-salon-vitrales.webp",
+        "caption": "Salón de los vitrales, con suelo de mármol.",
+        "alt": "Salón de los vitrales, con suelo de mármol.",
+        "source": ""
+       },
+       {
+        "thumb": "assets/img/galeria/miniaturas/napoleonico-salon-vista-elevada.webp",
+        "full": "assets/img/galeria/grandes/napoleonico-salon-vista-elevada.webp",
+        "caption": "Vista elevada del salón y sus vitrales.",
+        "alt": "Vista elevada del salón y sus vitrales.",
+        "source": ""
+       },
+       {
+        "thumb": "assets/img/galeria/miniaturas/napoleonico-biblioteca.webp",
+        "full": "assets/img/galeria/grandes/napoleonico-biblioteca.webp",
+        "caption": "Biblioteca de maderas preciosas y techumbre de vigas.",
+        "alt": "Biblioteca de maderas preciosas y techumbre de vigas.",
+        "source": ""
+       },
+       {
+        "thumb": "assets/img/galeria/miniaturas/napoleonico-salon-amarillo.webp",
+        "full": "assets/img/galeria/grandes/napoleonico-salon-amarillo.webp",
+        "caption": "Salón amarillo, con retratos y mobiliario de época.",
+        "alt": "Salón amarillo, con retratos y mobiliario de época.",
+        "source": ""
+       },
+       {
+        "thumb": "assets/img/galeria/miniaturas/napoleonico-comedor.webp",
+        "full": "assets/img/galeria/grandes/napoleonico-comedor.webp",
+        "caption": "Comedor, de paredes verdes y suelo ajedrezado.",
+        "alt": "Comedor, de paredes verdes y suelo ajedrezado.",
+        "source": ""
+       }
+      ]
+     },
+     {
+      "title": "La colección",
+      "images": [
+       {
+        "thumb": "assets/img/galeria/miniaturas/napoleonico-pintura-ecuestre.webp",
+        "full": "assets/img/galeria/grandes/napoleonico-pintura-ecuestre.webp",
+        "caption": "Pintura ecuestre sobre una cómoda con candelabros, en el gran salón.",
+        "alt": "Pintura ecuestre sobre una cómoda con candelabros, en el gran salón.",
+        "source": ""
+       },
+       {
+        "thumb": "assets/img/galeria/miniaturas/napoleonico-mascarilla.webp",
+        "full": "assets/img/galeria/grandes/napoleonico-mascarilla.webp",
+        "caption": "Mascarilla de yeso en una vitrina.",
+        "alt": "Mascarilla de yeso en una vitrina.",
+        "source": ""
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "type": "video",
+    "heading": "Video",
+    "caption": "Espacio reservado para el video del Museo Napoleónico.",
+    "src": "assets/video/museo.mp4",
+    "url": "",
+    "poster": ""
+   }
+  ]
+ },
+ "isa": {
+  "title": "Escuelas Nacionales de Arte de Cubanacán (ISA)",
+  "year": "1961–1965",
+  "band": "Utopía",
+  "sub": "La utopía de ladrillo y terracota · Ricardo Porro, Vittorio Garatti y Roberto Gottardi",
+  "desc": "Hablar de las Escuelas Nacionales de Arte de Cubanacán es adentrarse en uno de los episodios más audaces, poéticos y originales de la arquitectura moderna del siglo XX. Es la crónica de cómo una utopía política y pedagógica encontró su expresión no en el hormigón frío de la producción en serie, sino en la calidez de la tierra cocida, en el ladrillo y la terracota moldeados por la mano del hombre.",
+  "specs": [
+   "Arquitectura orgánica de bóvedas tabicadas (catalanas), de tradición mediterránea",
+   "Ladrillo y terracota de producción nacional",
+   "Ricardo Porro (Cuba), Vittorio Garatti y Roberto Gottardi (Italia)",
+   "Utopía política y pedagógica; Lista Indicativa de la UNESCO (2003) y Monumento Nacional (2010)"
+  ],
+  "img": "assets/img/isa.webp",
+  "alt": "ISA: cúpulas de ladrillo y bóvedas de las Escuelas Nacionales de Arte",
+  "sections": [
+   {
+    "type": "doc",
+    "heading": "I. El mito fundacional y la visión compartida (1961)",
+    "blocks": [
+     {
+      "p": "Para comprender la magnitud de este conjunto, es preciso situarnos en los primeros meses de 1961. Cuba atravesaba una transformación profunda tras el triunfo revolucionario de 1959. Con la nacionalización de las grandes propiedades urbanas y rústicas, las sesenta hectáreas del exclusivo Habana Country Club —hasta entonces santuario de la alta burguesía habanera— pasaron a titularidad pública."
+     },
+     {
+      "fig": "plano"
+     },
+     {
+      "p": "La historiografía y la memoria oral convergen en una escena de hondo calado simbólico: el 14 de marzo de 1961, Fidel Castro y Ernesto «Che» Guevara recorrieron los ondulados campos de golf participando en una célebre partida. De aquel recorrido surgió una decisión radical: transformar los predios del ocio aristocrático en la academia de artes más hermosa e integradora de América Latina y del Tercer Mundo."
+     },
+     {
+      "fig": "korda"
+     },
+     {
+      "p": "El encargo fue confiado al arquitecto cubano Ricardo Porro, recién regresado del exilio. Porro asumió la dirección general del proyecto, pero comprendió de inmediato que la escala del programa —cinco escuelas autónomas destinadas a Artes Plásticas, Danza Moderna, Música, Ballet y Teatro— requería una pluralidad de miradas para evitar la monotonía tipológica."
+     },
+     {
+      "p": "Es en este punto donde la historia de la arquitectura cubana se entrelaza de forma indeleble con Italia. Porro decidió convocar a dos jóvenes arquitectos italianos a quienes había conocido en Caracas durante su exilio y con quienes compartía una profunda afinidad teórica: Vittorio Garatti y Roberto Gottardi."
+     },
+     {
+      "p": "El objetivo fundacional era democratizar la enseñanza artística y dotar al nuevo proceso cultural de una arquitectura propia, distante tanto del funcionalismo racionalista del capitalismo occidental como del realismo socialista soviético."
+     },
+     {
+      "p": "Juntos establecieron tres premisas proyectuales insalvables que garantizarían la unidad estética del complejo sin anular la libertad expresiva de cada autor:"
+     },
+     {
+      "list": [
+       {
+        "term": "1. Diálogo absoluto con el paisaje",
+        "text": "Respetar la topografía ondulada del antiguo campo de golf, la vegetación autóctona y el curso meándrico del río Quibú."
+       },
+       {
+        "term": "2. Unidad de materialidad",
+        "text": "Emplear el ladrillo y la terracota de producción nacional como elemento integrador de textura y color."
+       },
+       {
+        "term": "3. Adoptar la bóveda tabicada (catalana)",
+        "text": "Utilizar la construcción abovedada de ladrillo como sistema estructural primario, lo que permitía cubrir grandes luces trabajando a compresión pura, sin depender del acero ni del cemento importados."
+       }
+      ]
+     },
+     {
+      "fig": "distribucion"
+     }
+    ]
+   },
+   {
+    "type": "doc",
+    "heading": "Contexto histórico, político y material (1961–1965)",
+    "blocks": [
+     {
+      "p": "El desarrollo constructivo del conjunto estuvo marcado por las complejas dinámicas de la Guerra Fría y la transformación socioeconómica de la isla:"
+     },
+     {
+      "list": [
+       {
+        "term": "Efervescencia creativa (1961–1965)",
+        "text": "Período de intensa experimentación donde la arquitectura buscó traducir la identidad nacional, el clima tropical y la libertad expresiva mediante formas orgánicas y envolventes."
+       },
+       {
+        "term": "La restricción de insumos y la poética de la terracota",
+        "text": "Tras decretarse el embargo comercial estadounidense en 1962, Cuba sufrió una severa paralización en el suministro de acero estructural y cemento Portland. Ante esta crisis, los proyectistas adoptaron la tradición mediterránea de la bóveda tabicada o catalana. Apoyándose en la producción local de ladrillos y baldosas de terracota, y contando con la pericia de maestros de obra de origen español (como el maestro Manuel Moreno), cubrieron grandes luces a compresión pura, convirtiendo la escasez en una poética espacial inconfundible."
+       },
+       {
+        "term": "Paralización de las obras (1965)",
+        "text": "Hacia 1964, la política oficial de la construcción viró radicalmente hacia la industrialización masiva, el funcionalismo utilitario y los sistemas prefabricados (como el sistema Gran Panel Soviético). Las estructuras artesanales y sensuales de Cubanacán fueron blanco de duras críticas burocráticas, siendo calificadas despectivamente de «elitistas», «costosas» y «expresionistas». En 1965 se interrumpieron formalmente los fondos, dejando los edificios inconclusos."
+       }
+      ]
+     },
+     {
+      "fig": "boveda"
+     },
+     {
+      "fig": "revista"
+     }
+    ]
+   },
+   {
+    "type": "doc",
+    "heading": "II. El encuentro de dos mundos: la aportación italiana y el contexto de posguerra",
+    "blocks": [
+     {
+      "p": "Para aquilatar con precisión la contribución italiana en Cubanacán, es necesario examinar el bagaje intelectual que Garatti y Gottardi trasladaron a La Habana."
+     },
+     {
+      "p": "Ambos proyectistas pertenecían a la generación formada en la Italia de posguerra, un momento de intensa revisión crítica del Estilo Internacional. Vittorio Garatti, graduado en el Politécnico de Milán en 1957, creció en el ambiente intelectual articulado por Ernesto Nathan Rogers y la revista Casabella-Continuità. Esta corriente rechazaba el funcionalismo abstracto y dogmático, promoviendo una arquitectura atenta a las «preexistencias ambientales», a la memoria histórica de los materiales y al arraigo socio-cultural."
+     },
+     {
+      "p": "Por su parte, Roberto Gottardi, formado en el Istituto Universitario di Architettura di Venezia (IUAV), aportaba la sobriedad analítica y la sensibilidad espacial propia de la tradición veneciana, donde la arquitectura es entendida como un recorrido de recintos, muros y descubrimientos interiores."
+     },
+     {
+      "p": "A finales de los años cincuenta, ambos arquitectos emigraron a Venezuela para integrarse en el Banco Obrero de Caracas bajo la dirección de Carlos Raúl Villanueva. Allí experimentaron de cerca la síntesis de las artes y la adaptación del lenguaje moderno al clima tropical. Cuando Ricardo Porro los convoca desde La Habana en 1961, Garatti y Gottardi no dudan en sumarse a la experiencia cubana. Su aportación no se limitó a una destreza técnica refinada; introdujeron una mirada capaz de interpretar la luz, la exuberancia vegetal y la atmósfera del Caribe desde la densidad poética de la vanguardia europea."
+     },
+     {
+      "sub": "Los arquitectos y la participación italiana"
+     },
+     {
+      "p": "Dirección general del proyecto: Ricardo Porro (Cuba, 1925–2014). Asignación de obras por arquitecto:"
+     },
+     {
+      "people": [
+       {
+        "tag": "porro",
+        "name": "Ricardo Porro",
+        "dates": "Cuba · 1925–2014",
+        "text": "Se había formado en la Universidad de La Habana y completado estudios en Francia e Italia. Durante su exilio en Caracas, a finales de los años cincuenta, laboró en el Banco Obrero de Venezuela bajo la tutela de Carlos Raúl Villanueva, donde trabó amistad con los jóvenes arquitectos italianos Vittorio Garatti y Roberto Gottardi.",
+        "noteLabel": "Escuelas",
+        "cuba": "Escuela de Artes Plásticas | Escuela de Danza Moderna"
+       },
+       {
+        "tag": "garatti",
+        "name": "Vittorio Garatti",
+        "dates": "Italia",
+        "text": "Graduado en el Politécnico de Milán en 1957.",
+        "noteLabel": "Escuelas",
+        "cuba": "Escuela de Música | Escuela de Ballet (Danza Clásica)"
+       },
+       {
+        "tag": "gottardi",
+        "name": "Roberto Gottardi",
+        "dates": "Italia",
+        "text": "Formado en el Istituto Universitario di Architettura di Venezia (IUAV).",
+        "noteLabel": "Escuela",
+        "cuba": "Escuela de Arte Dramático (Teatro)"
+       }
+      ]
+     },
+     {
+      "p": "En 1961, Porro los invita a incorporarse al proyecto habanero. Garatti y Gottardi traían consigo las discusiones del debate italiano de posguerra (Casabella-Continuità, Ernesto Nathan Rogers). Esta corriente cuestionaba la frialdad del Estilo Internacional y defendía el respeto a la memoria histórica, al contexto urbano y a los materiales autóctonos, sensibilidad que encajó perfectamente con el paisaje tropical caribeño."
+     },
+     {
+      "fig": "ida_kar"
+     },
+     {
+      "fig": "porro_obra"
+     }
+    ]
+   },
+   {
+    "type": "doc",
+    "heading": "III. La sinfonía orgánica: análisis de las cinco escuelas",
+    "blocks": [
+     {
+      "p": "Aunque cada uno de los tres arquitectos asumió la autoría de obras específicas, el triunfo de Cubanacán radica en la manera en que los cinco edificios componen una sinfonía espacial unitaria."
+     },
+     {
+      "p": "El lenguaje arquitectónico de Cubanacán se vertebra sobre tres acuerdos de diseño: integración paisajística con el sotobosque y el río Quibú, empleo de la terracota como unidad cromática y textura común, y uso de la bóveda tabicada como generador formal."
+     },
+     {
+      "sub": "1. Ricardo Porro: la sensualidad expresionista y afrocubana"
+     },
+     {
+      "p": "Ricardo Porro proyectó la Escuela de Artes Plásticas y la Escuela de Danza Moderna. Su lenguaje es marcadamente orgánico, cargado de metáforas vitales, eróticas y de la ancestralidad afrocubana."
+     },
+     {
+      "p": "se organiza como un poblado curvilíneo. Sus talleres están coronados por cúpulas tabicadas cuyas claraboyas cónicas captan la luz cenital, evocando formas marianas y volcánicas que tamizan el sol del trópico sobre los espacios de creación.",
+      "lead": "La Escuela de Artes Plásticas"
+     },
+     {
+      "fig": "persp_aerea"
+     },
+     {
+      "fig": "persp_ext"
+     },
+     {
+      "fig": "obra_aerea"
+     },
+     {
+      "fig": "azotea"
+     },
+     {
+      "fig": "solar"
+     },
+     {
+      "p": "traduce en ladrillo el dinamismo y la tensión del baile. Porro concibió una planta expansiva donde las bóvedas contiguas parecen brotar de la tierra, creando recintos acristalados donde la luz y la sombra acompañan el movimiento del cuerpo.",
+      "lead": "La Escuela de Danza Moderna"
+     },
+     {
+      "sub": "2. Vittorio Garatti: la integración paisajística, la fluidez y el vuelo estructural"
+     },
+     {
+      "p": "Vittorio Garatti asumió dos de las obras de mayor escala y complejidad espacial: la Escuela de Música y la Escuela de Ballet (Danza Clásica)."
+     },
+     {
+      "p": "es una impresionante serpiente de terracota de más de 300 metros de longitud que se adapta con absoluta delicadeza a la ribera del río Quibú. Garatti rehuyó el bloque masivo: diseñó una cinta curva abovedada que alberga los cubículos de ensayo individual. Las estructuras parabólicas de ladrillo no solo brindan un perfil visual fascinante, sino que resuelven de forma brillante la acústica y el aislamiento sonoro.",
+      "lead": "La Escuela de Música"
+     },
+     {
+      "fig": "musica"
+     },
+     {
+      "fig": "prometeo"
+     },
+     {
+      "p": "representa uno de los momentos cumbres de la ingeniería abovedada en América Latina. Garatti concibió un conjunto de cúpulas e hipérboles de ladrillo tabicado que parecen flotar sobre el sotobosque. El espacio interior es de una fluidez transparente, donde los pabellones de ensayo se entrelazan mediante rampas y pasarelas suspendidas.",
+      "lead": "La Escuela de Ballet (Danza Clásica)"
+     },
+     {
+      "sub": "3. Roberto Gottardi: la ciudad interior y la tensión escénica"
+     },
+     {
+      "p": "En la Escuela de Arte Dramático (Teatro), Roberto Gottardi adoptó una estrategia opuesta pero complementaria a la de Garatti. Mientras Garatti abría los edificios hacia el paisaje, Gottardi proyectó hacia adentro."
+     },
+     {
+      "p": "Concebida como una micro-ciudad amurallada de geometría poligonal, la Escuela de Teatro propone una experiencia introvertida. El edificio se articula mediante calles interiores, pequeñas plazas, escalinatas y pasadizos estrechos que recuerdan la traza urbana medieval o los rincones de Venecia. El usuario no entra a un edificio convencional, sino que habita una escenografía continua donde la arquitectura misma es representación y misterio."
+     },
+     {
+      "fig": "teatro_pasillos"
+     },
+     {
+      "fig": "teatro_aparejo"
+     }
+    ]
+   },
+   {
+    "type": "doc",
+    "heading": "IV. El contexto político: parálisis e interrupción (1965)",
+    "blocks": [
+     {
+      "p": "El destino de las Escuelas Nacionales de Arte sufrió un giro drástico a partir de 1964. Con la consolidación de los vínculos políticos y económicos de Cuba con el bloque soviético, la doctrina oficial de la edificación viró hacia la prefabricación pesada, la estandarización masiva y el funcionalismo utilitario (materializado en los polígonos del sistema Gran Panel Soviético)."
+     },
+     {
+      "p": "En ese nuevo marco dogmático, la expresividad artesanal y la poética de Cubanacán comenzaron a ser objeto de severas críticas en foros burocráticos. Se acusó a las obras de ser «elitistas», «costosas», «irracionales» e influenciadas por un «expresionismo burgués». El uso de la bóveda tabicada fue descalificado como una técnica «artesanal y obsoleta» frente al avance de los componentes prefabricados."
+     },
+     {
+      "p": "En 1965 se congelaron las asignaciones presupuestarias y las obras se detuvieron formalmente, dejando inconclusas las escuelas de Ballet, Música, Teatro y Danza Moderna. En 1966, Ricardo Porro trasladó su residencia a París. Vittorio Garatti permaneció en la isla contribuyendo a proyectos urbanísticos hasta 1974, cuando debió retornar a Italia. Roberto Gottardi fue el único de los tres creadores que decidió permanecer definitivamente en Cuba, desarrollando su magisterio y su labor profesional en La Habana hasta su deceso en 2017."
+     }
+    ]
+   },
+   {
+    "type": "doc",
+    "heading": "V. El devenir posterior: del ISA al reconocimiento patrimonial nacional e internacional",
+    "blocks": [
+     {
+      "p": "A pesar del abandono oficial de los astilleros constructivos, la potencia espacial de Cubanacán resistió el paso del tiempo. Los pabellones terminados y semiterminados continuaron acogiendo la formación de generaciones de artistas. En 1976 se fundó el Instituto Superior de Arte (ISA), convirtiendo el recinto en la universidad de las artes de Cuba, si bien operando en instalaciones parcialmente inconclusas y afectadas por el clima tropical."
+     },
+     {
+      "fig": "ruinas"
+     },
+     {
+      "fig": "estado2012"
+     },
+     {
+      "fig": "satelital"
+     },
+     {
+      "p": "A nivel internacional, el valor excepcional del conjunto fue reconocido desde sus inicios. Ya en noviembre de 1964, el eminente crítico italiano Bruno Zevi publicó un amplio reportaje en L'architettura, cronache e storia, destacando la brillantez de la respuesta cubana a la arquitectura contemporánea."
+     },
+     {
+      "p": "Con el cambio de siglo, la difusión del libro Revolution of Forms: Cuba's Forgotten Art Schools (1999), del arquitecto e historiador estadounidense John Loomis, reubicó al conjunto en el centro del debate arquitectónico global. Su repercusión impulsó el diálogo institucional para la elaboración de planes maestros de restauración con la participación de los arquitectos originales."
+     },
+     {
+      "timeline": {
+       "title": "Cronología patrimonial e internacional",
+       "items": [
+        {
+         "year": "1964",
+         "text": "Publicación del ensayo fundamental de Bruno Zevi en la revista italiana L'architettura, cronache e storia, consagrando el proyecto a nivel internacional."
+        },
+        {
+         "year": "2000–2002",
+         "text": "La institución World Monuments Fund (WMF) inscribió a las escuelas en su programa World Monuments Watch, alertando sobre la urgencia de su conservación."
+        },
+        {
+         "year": "2003 (28 de febrero)",
+         "text": "Las Escuelas Nacionales de Arte fueron registradas oficialmente en la Lista Indicativa del Patrimonio Mundial de la UNESCO (Referencia 1798)."
+        },
+        {
+         "year": "2010",
+         "text": "El Consejo Nacional de Patrimonio Cultural otorgó al conjunto la máxima protección legal mediante la Declaratoria de Monumento Nacional de la República de Cuba (Resolución No. 3/2010)."
+        }
+       ]
+      }
+     },
+     {
+      "p": "Asimismo, en la década del 2000 el Gobierno cubano promovió el reencuentro de los tres proyectistas originales —Porro, Garatti y Gottardi— encomendándoles el diseño de los Planes Maestros para la restauración y culminación de sus obras."
+     }
+    ]
+   },
+   {
+    "type": "doc",
+    "heading": "VI. Conclusión",
+    "blocks": [
+     {
+      "p": "Las Escuelas Nacionales de Arte de Cubanacán constituyen un hito insuperable de la cultura arquitectónica del siglo XX. Representan el instante poético en que la identidad caribeña, la urgencia social y el genio proyectual ítalo-cubano convergieron para demostrar que la arquitectura puede ser, al mismo tiempo, vanguardista, profundamente arraigada en el territorio y humanista."
+     },
+     {
+      "p": "La lección de Cubanacán —su «utopía de ladrillo y terracota»— mantiene una vigencia deslumbrante: demuestra que la verdadera belleza y la permanencia nacen del respeto por el paisaje, del dominio del material local y de la convicción de que el arte es un derecho inalienable de los pueblos."
+     }
+    ]
+   },
+   {
+    "type": "doc",
+    "heading": "Ficha técnica e inventario histórico del conjunto",
+    "blocks": [
+     {
+      "schools": [
+       {
+        "name": "Artes Plásticas",
+        "arq": "Ricardo Porro",
+        "nac": "Cuba",
+        "estado": "Concluida",
+        "text": "Poblado orgánico de cúpulas tabicadas con claraboyas cónicas y accesos de luz cenital."
+       },
+       {
+        "name": "Danza Moderna",
+        "arq": "Ricardo Porro",
+        "nac": "Cuba",
+        "estado": "Inconclusa",
+        "text": "Formas expresionistas inspiradas en la cultura afrocubana. Bóvedas catalanas continuas."
+       },
+       {
+        "name": "Música",
+        "arq": "Vittorio Garatti",
+        "nac": "Italia",
+        "estado": "Inconclusa",
+        "text": "Cinta meándrica de 300 m bordeando el río Quibú. Bóvedas parabólicas de alta acústica."
+       },
+       {
+        "name": "Ballet (Danza Clásica)",
+        "arq": "Vittorio Garatti",
+        "nac": "Italia",
+        "estado": "Inconclusa",
+        "text": "Cúpulas e hipérboles tabicadas elevadas. Gran fluidez espacial y transparencia paisajística."
+       },
+       {
+        "name": "Arte Dramático (Teatro)",
+        "arq": "Roberto Gottardi",
+        "nac": "Italia",
+        "estado": "Inconclusa",
+        "text": "Micro-ciudad amurallada de planta poligonal. Pasadizos, recintos e introspección escénica."
+       }
+      ],
+      "note": "Estado constructivo en 1965."
+     }
+    ]
+   },
+   {
+    "type": "doc",
+    "heading": "Referencias bibliográficas",
+    "blocks": [
+     {
+      "refs": [
+       {
+        "cite": "Garatti, Vittorio. (2012).",
+        "title": "Cubanacán: Le Scuole Nazionali d'Arte di L'Avana.",
+        "rest": "Milán: Politecnico di Milano.",
+        "note": "Estudio monográfico y testimonio gráfico de uno de los proyectistas originales sobre el diseño de las escuelas de Música y Ballet."
+       },
+       {
+        "cite": "Loomis, John A. (1999).",
+        "title": "Revolution of Forms: Cuba's Forgotten Art Schools.",
+        "rest": "Princeton: Princeton Architectural Press.",
+        "note": "Obra historiográfica fundamental que rescató el conjunto para la crítica internacional, con planos, fotografías históricas y entrevistas directas con Porro, Garatti y Gottardi."
+       },
+       {
+        "cite": "Martín Zequeira, María Elena. (2006).",
+        "title": "Guía de Arquitectura de La Habana.",
+        "rest": "La Habana: Agencia Española de Cooperación Internacional para el Desarrollo (AECID).",
+        "note": "Catálogo técnico sobre la evolución urbana y patrimonial de los edificios habaneros."
+       },
+       {
+        "cite": "Porro, Ricardo. (1982).",
+        "title": "Obras y proyectos.",
+        "rest": "Madrid: Electa España.",
+        "note": "Reflexiones teóricas del autor sobre su concepción del espacio orgánico y el erotismo en la arquitectura."
+       },
+       {
+        "cite": "Segre, Roberto. (1989).",
+        "title": "Arquitectura y urbanismo de la Revolución Cubana.",
+        "rest": "La Habana: Editorial Pueblo y Educación.",
+        "note": "Análisis historiográfico clásico sobre el contexto político, social y constructivo en Cuba de 1959 a 1980."
+       },
+       {
+        "cite": "UNESCO World Heritage Centre. (2003).",
+        "title": "National Art Schools, Cubanacán.",
+        "rest": "Tentative Lists (Ref. 1798, fecha de inscripción: 28 de febrero de 2003). París: UNESCO.",
+        "note": "Ficha oficial de inclusión del conjunto en la Lista Indicativa de la UNESCO."
+       },
+       {
+        "cite": "Zevi, Bruno. (1964).",
+        "title": "«Le Scuole di Cubanacán a L'Avana».",
+        "rest": "L'architettura, cronache e storia, vol. 10, no. 110, pp. 82-91.",
+        "note": "Artículo pionero de la crítica internacional que consagró la relevancia de las obras de Cubanacán a nivel global."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "type": "doc",
+    "heading": "Ver videos",
+    "blocks": [
+     {
+      "links": [
+       {
+        "kicker": "Video 1 · YouTube",
+        "title": "Historia del ISA Instituto Superior de Arte de La Habana",
+        "url": "https://www.youtube.com/watch?v=NYmIsOJ-odo"
+       },
+       {
+        "kicker": "Video 2 · YouTube",
+        "title": "Entre cuentos y leyendas",
+        "url": "https://www.youtube.com/watch?v=5JzEd25vpbA"
+       }
+      ],
+      "note": "Los videos se abren en YouTube, en otra pestaña, y requieren conexión a internet."
+     }
+    ]
+   }
+  ],
+  "images": {
+   "plano": {
+    "src": "assets/img/isa/isa-plano-country-club-park.webp",
+    "w": 1000,
+    "h": 1096,
+    "cap": "Plano de subdivisión del Country Club Park (1924).",
+    "alt": "Plano de subdivisión del Country Club Park (1924).",
+    "ficha": [
+     [
+      "Tipo",
+      "Plano histórico digitalizado"
+     ],
+     [
+      "Título",
+      "Plano de subdivisión Country Club Park. Propiedad del Country Club Park Investment Company, Habana, Cuba"
+     ],
+     [
+      "Fecha",
+      "1924"
+     ],
+     [
+      "Autor",
+      "Por identificar"
+     ],
+     [
+      "Fuente",
+      "Colección David Rumsey"
+     ],
+     [
+      "Lugar",
+      "La Habana, Cuba"
+     ],
+     [
+      "Nota",
+      "Antecedente documental del territorio del Country Club. No representa específicamente la topografía del campo de golf."
+     ]
+    ]
+   },
+   "korda": {
+    "src": "assets/img/isa/isa-korda-golf.webp",
+    "w": 799,
+    "h": 583,
+    "cap": "Fidel Castro y Ernesto «Che» Guevara en una partida de golf en el antiguo Habana Country Club (Alberto Korda, 1961).",
+    "alt": "Fidel Castro y Ernesto «Che» Guevara en una partida de golf en el antiguo Habana Country Club (Alberto Korda, 1961).",
+    "ficha": [
+     [
+      "Tipo",
+      "Fotografía (copia firmada y numerada 155/250)"
+     ],
+     [
+      "Título",
+      "Fidel Castro y Ernesto «Che» Guevara durante una partida de golf en los terrenos del antiguo Habana Country Club"
+     ],
+     [
+      "Fecha",
+      "1961"
+     ],
+     [
+      "Autor",
+      "Alberto Korda"
+     ],
+     [
+      "Fuente",
+      "Reproducción de una copia firmada por Korda (consultada en Artsy y Swann Galleries)"
+     ],
+     [
+      "Lugar",
+      "Antiguo Habana Country Club, La Habana"
+     ],
+     [
+      "Nota",
+      "Las fuentes consultadas ofrecen dataciones diferentes, aunque coinciden en situar la imagen en 1961."
+     ]
+    ]
+   },
+   "distribucion": {
+    "src": "assets/img/isa/isa-distribucion-escuelas.webp",
+    "w": 1218,
+    "h": 860,
+    "cap": "Distribución de las cinco escuelas en el antiguo campo de golf, junto al río Quibú.",
+    "alt": "Distribución de las cinco escuelas en el antiguo campo de golf, junto al río Quibú.",
+    "ficha": [
+     [
+      "Tipo",
+      "Plano de conjunto con fotografías de las escuelas"
+     ],
+     [
+      "Título",
+      "Distribución de las Escuelas Nacionales de Arte (A. Ballet; B. Música; C. Artes Plásticas; D. Arte Dramático; E. Danza Moderna)"
+     ],
+     [
+      "Fecha",
+      "Por identificar"
+     ],
+     [
+      "Autor",
+      "Por identificar"
+     ],
+     [
+      "Fuente",
+      "Por identificar"
+     ],
+     [
+      "Obra",
+      "Conjunto de las Escuelas Nacionales de Arte, Cubanacán"
+     ],
+     [
+      "Nota",
+      "Muestra cómo el río Quibú, las pendientes y las antiguas calles perimetrales condicionaron la ubicación de las escuelas (estudio de referencia: María José Pizarro y Óscar Rueda)."
+     ]
+    ]
+   },
+   "boveda": {
+    "src": "assets/img/isa/isa-boveda-experimental-1961.webp",
+    "w": 1000,
+    "h": 797,
+    "cap": "Escuela experimental de bóvedas tabicadas en los terrenos del antiguo Habana Country Club (Cubanacán, 1961).",
+    "alt": "Escuela experimental de bóvedas tabicadas en los terrenos del antiguo Habana Country Club (Cubanacán, 1961).",
+    "ficha": [
+     [
+      "Tipo",
+      "Fotografía"
+     ],
+     [
+      "Título",
+      "Escuela experimental de bóvedas tabicadas en los terrenos del antiguo Habana Country Club"
+     ],
+     [
+      "Fecha",
+      "1961"
+     ],
+     [
+      "Autor",
+      "Por identificar"
+     ],
+     [
+      "Fuente",
+      "Archivo Vittorio Garatti"
+     ],
+     [
+      "Lugar",
+      "Cubanacán, La Habana"
+     ],
+     [
+      "Nota",
+      "Reproducida en Pizarro Juanas y Rueda Jiménez, «1961. La ciudad de las artes. Un proyecto innovador», Arquitectura y Urbanismo, 2019, p. 70. No se ha verificado el depósito actual del original."
+     ]
+    ]
+   },
+   "revista": {
+    "src": "assets/img/isa/isa-revista-arquitectura-1957.webp",
+    "w": 768,
+    "h": 1024,
+    "cap": "Portada de la revista Arquitectura, febrero de 1957 (n.º 283).",
+    "alt": "Portada de la revista Arquitectura, febrero de 1957 (n.º 283).",
+    "ficha": [
+     [
+      "Tipo",
+      "Portada de revista"
+     ],
+     [
+      "Título",
+      "Arquitectura, órgano del Colegio Nacional de Arquitectos de Cuba, año XXV, n.º 283"
+     ],
+     [
+      "Fecha",
+      "Febrero de 1957"
+     ],
+     [
+      "Autor",
+      "Por identificar"
+     ],
+     [
+      "Fuente",
+      "Por identificar"
+     ],
+     [
+      "Nota",
+      "Ejemplar anterior al período de las Escuelas Nacionales de Arte. Ilustra la prensa especializada de la época; los debates de 1963–1965 aparecieron en publicaciones como Arquitectura/Cuba y la revista Cuba."
+     ]
+    ]
+   },
+   "ida_kar": {
+    "src": "assets/img/isa/isa-porro-ida-kar-1964.webp",
+    "w": 1323,
+    "h": 1400,
+    "cap": "Ricardo Porro en los terrenos de la Escuela de Artes Plásticas durante su construcción (Ida Kar, 1964).",
+    "alt": "Ricardo Porro en los terrenos de la Escuela de Artes Plásticas durante su construcción (Ida Kar, 1964).",
+    "ficha": [
+     [
+      "Tipo",
+      "Fotografía (retrato)"
+     ],
+     [
+      "Título",
+      "Retrato de Ricardo Porro en los terrenos de la Escuela de Artes Plásticas durante su construcción"
+     ],
+     [
+      "Fecha",
+      "1964"
+     ],
+     [
+      "Autor",
+      "Ida Kar"
+     ],
+     [
+      "Fuente",
+      "National Portrait Gallery, Londres"
+     ],
+     [
+      "Obra",
+      "Escuela de Artes Plásticas (Ricardo Porro)"
+     ]
+    ]
+   },
+   "porro_obra": {
+    "src": "assets/img/isa/isa-porro-obra.webp",
+    "w": 600,
+    "h": 800,
+    "cap": "Ricardo Porro en un espacio de ladrillo en construcción.",
+    "alt": "Ricardo Porro en un espacio de ladrillo en construcción.",
+    "ficha": [
+     [
+      "Tipo",
+      "Fotografía (retrato)"
+     ],
+     [
+      "Título",
+      "Ricardo Porro en un espacio de ladrillo en construcción"
+     ],
+     [
+      "Fecha",
+      "Por identificar"
+     ],
+     [
+      "Autor",
+      "Por identificar"
+     ],
+     [
+      "Fuente",
+      "Por identificar"
+     ],
+     [
+      "Nota",
+      "La National Portrait Gallery de Londres conserva otro retrato de Porro realizado por Ida Kar en 1964; esta imagen podría pertenecer a esa serie (por confirmar)."
+     ]
+    ]
+   },
+   "persp_aerea": {
+    "src": "assets/img/isa/isa-porro-perspectiva-aerea.webp",
+    "w": 1232,
+    "h": 860,
+    "cap": "Escuela de Artes Plásticas: perspectiva aérea a tinta, firmada por Ricardo Porro.",
+    "alt": "Escuela de Artes Plásticas: perspectiva aérea a tinta, firmada por Ricardo Porro.",
+    "ficha": [
+     [
+      "Tipo",
+      "Dibujo a tinta (perspectiva aérea)"
+     ],
+     [
+      "Título",
+      "Escuela de Artes Plásticas: perspectiva aérea del conjunto"
+     ],
+     [
+      "Fecha",
+      "Por identificar"
+     ],
+     [
+      "Autor",
+      "Ricardo Porro (firma visible en el dibujo)"
+     ],
+     [
+      "Fuente",
+      "Por identificar"
+     ],
+     [
+      "Obra",
+      "Escuela de Artes Plásticas (Ricardo Porro)"
+     ],
+     [
+      "Nota",
+      "Perspectiva; no es una sección."
+     ]
+    ]
+   },
+   "persp_ext": {
+    "src": "assets/img/isa/isa-porro-perspectiva-exterior.webp",
+    "w": 823,
+    "h": 565,
+    "cap": "Escuela de Artes Plásticas: dibujo original de proyecto (perspectiva), firmado por Ricardo Porro.",
+    "alt": "Escuela de Artes Plásticas: dibujo original de proyecto (perspectiva), firmado por Ricardo Porro.",
+    "ficha": [
+     [
+      "Tipo",
+      "Dibujo a tinta (perspectiva)"
+     ],
+     [
+      "Título",
+      "Escuela de Artes Plásticas: dibujo original de proyecto"
+     ],
+     [
+      "Fecha",
+      "Por identificar"
+     ],
+     [
+      "Autor",
+      "Ricardo Porro (firma visible en el dibujo)"
+     ],
+     [
+      "Fuente",
+      "Por identificar"
+     ],
+     [
+      "Obra",
+      "Escuela de Artes Plásticas (Ricardo Porro)"
+     ],
+     [
+      "Nota",
+      "Perspectiva; no es una sección."
+     ]
+    ]
+   },
+   "obra_aerea": {
+    "src": "assets/img/isa/isa-artes-plasticas-obra-aerea.webp",
+    "w": 1280,
+    "h": 720,
+    "cap": "Escuela de Artes Plásticas: vista aérea de las cúpulas durante la construcción.",
+    "alt": "Escuela de Artes Plásticas: vista aérea de las cúpulas durante la construcción.",
+    "ficha": [
+     [
+      "Tipo",
+      "Fotografía aérea"
+     ],
+     [
+      "Título",
+      "Escuelas de Arte de Cubanacán: vista aérea de las cúpulas durante la construcción"
+     ],
+     [
+      "Fecha",
+      "1961 (por confirmar)"
+     ],
+     [
+      "Autor",
+      "Por identificar"
+     ],
+     [
+      "Fuente",
+      "Por identificar"
+     ],
+     [
+      "Obra",
+      "Escuela de Artes Plásticas (Ricardo Porro)"
+     ]
+    ]
+   },
+   "azotea": {
+    "src": "assets/img/isa/isa-artes-plasticas-azotea-color.webp",
+    "w": 1400,
+    "h": 889,
+    "cap": "Escuela de Artes Plásticas: cúpulas, lucernarios en abanico y bóvedas tabicadas vistas desde la cubierta.",
+    "alt": "Escuela de Artes Plásticas: cúpulas, lucernarios en abanico y bóvedas tabicadas vistas desde la cubierta.",
+    "ficha": [
+     [
+      "Tipo",
+      "Fotografía en color"
+     ],
+     [
+      "Título",
+      "Cúpulas, lucernarios en abanico y bóvedas tabicadas vistos desde la cubierta"
+     ],
+     [
+      "Fecha",
+      "Entre 1961 y 1965 (por confirmar)"
+     ],
+     [
+      "Autor",
+      "Por identificar"
+     ],
+     [
+      "Fuente",
+      "Por identificar"
+     ],
+     [
+      "Obra",
+      "Escuela de Artes Plásticas (Ricardo Porro)"
+     ]
+    ]
+   },
+   "solar": {
+    "src": "assets/img/isa/isa-artes-plasticas-analisis-solar.webp",
+    "w": 1200,
+    "h": 714,
+    "cap": "Escuela de Artes Plásticas: recorridos solares y secciones correspondientes (La Habana, 23° latitud norte).",
+    "alt": "Escuela de Artes Plásticas: recorridos solares y secciones correspondientes (La Habana, 23° latitud norte).",
+    "ficha": [
+     [
+      "Tipo",
+      "Dibujo de análisis (planta y tres secciones)"
+     ],
+     [
+      "Título",
+      "School of Plastic Arts, National Arts School — Primary solar paths and corresponding sections"
+     ],
+     [
+      "Fecha",
+      "Por identificar"
+     ],
+     [
+      "Autor",
+      "Por identificar"
+     ],
+     [
+      "Fuente",
+      "Por identificar"
+     ],
+     [
+      "Obra",
+      "Escuela de Artes Plásticas (Ricardo Porro)"
+     ],
+     [
+      "Nota",
+      "Dibujo de análisis; no es un plano original de archivo."
+     ]
+    ]
+   },
+   "musica": {
+    "src": "assets/img/isa/isa-musica-bovedas.webp",
+    "w": 1400,
+    "h": 1050,
+    "cap": "Escuela de Música: bóvedas de ladrillo y perfil ondulado del edificio.",
+    "alt": "Escuela de Música: bóvedas de ladrillo y perfil ondulado del edificio.",
+    "ficha": [
+     [
+      "Tipo",
+      "Fotografía"
+     ],
+     [
+      "Título",
+      "Escuela de Música: bóvedas de ladrillo"
+     ],
+     [
+      "Fecha",
+      "Por identificar"
+     ],
+     [
+      "Autor",
+      "Por identificar"
+     ],
+     [
+      "Fuente",
+      "Por identificar"
+     ],
+     [
+      "Obra",
+      "Escuela de Música (Vittorio Garatti)"
+     ]
+    ]
+   },
+   "prometeo": {
+    "src": "assets/img/isa/isa-prometeo-seccion.webp",
+    "w": 700,
+    "h": 479,
+    "cap": "Sección 4-4 de «Il Prometeo», laboratorio de investigación musical (iglesia de San Lorenzo, Venecia).",
+    "alt": "Sección 4-4 de «Il Prometeo», laboratorio de investigación musical (iglesia de San Lorenzo, Venecia).",
+    "ficha": [
+     [
+      "Tipo",
+      "Dibujo técnico (sección)"
+     ],
+     [
+      "Título",
+      "Il Prometeo. Laboratorio di ricerca musicale collocato nella chiesa di San Lorenzo, Venezia — Sezione 4-4"
+     ],
+     [
+      "Fecha",
+      "Por identificar"
+     ],
+     [
+      "Autor",
+      "Por identificar"
+     ],
+     [
+      "Fuente",
+      "Por identificar"
+     ],
+     [
+      "Nota",
+      "Se incluye por indicación del equipo editorial como corte del edificio «gusano» (Escuela de Música). Su rótulo, sin embargo, remite a un proyecto veneciano y no a las Escuelas Nacionales de Arte; está pendiente de sustituirlo por el corte original de la Escuela de Música (Archivo ISA)."
+     ]
+    ]
+   },
+   "teatro_pasillos": {
+    "src": "assets/img/isa/isa-teatro-pasillos.webp",
+    "w": 685,
+    "h": 419,
+    "cap": "Escuela de Arte Dramático: pasillos interiores y recorridos entre los espacios docentes.",
+    "alt": "Escuela de Arte Dramático: pasillos interiores y recorridos entre los espacios docentes.",
+    "ficha": [
+     [
+      "Tipo",
+      "Fotografía"
+     ],
+     [
+      "Título",
+      "Pasillos interiores y recorridos entre los espacios docentes"
+     ],
+     [
+      "Fecha",
+      "Por identificar"
+     ],
+     [
+      "Autor",
+      "Por identificar"
+     ],
+     [
+      "Fuente",
+      "Por identificar"
+     ],
+     [
+      "Obra",
+      "Escuela de Arte Dramático (Roberto Gottardi)"
+     ]
+    ]
+   },
+   "teatro_aparejo": {
+    "src": "assets/img/isa/isa-teatro-aparejo.webp",
+    "w": 780,
+    "h": 439,
+    "cap": "Escuela de Arte Dramático: detalles de aparejo y superficies cerámicas.",
+    "alt": "Escuela de Arte Dramático: detalles de aparejo y superficies cerámicas.",
+    "ficha": [
+     [
+      "Tipo",
+      "Fotografía"
+     ],
+     [
+      "Título",
+      "Detalles de aparejo y superficies cerámicas"
+     ],
+     [
+      "Fecha",
+      "Por identificar"
+     ],
+     [
+      "Autor",
+      "Por identificar"
+     ],
+     [
+      "Fuente",
+      "Por identificar"
+     ],
+     [
+      "Obra",
+      "Escuela de Arte Dramático (Roberto Gottardi)"
+     ],
+     [
+      "Nota",
+      "Atribución a la Escuela de Arte Dramático según el título del archivo; por confirmar."
+     ]
+    ]
+   },
+   "ruinas": {
+    "src": "assets/img/isa/isa-artes-plasticas-ruinas.webp",
+    "w": 1147,
+    "h": 860,
+    "cap": "Escuela de Artes Plásticas: bóvedas y muros de ladrillo vistos a ras de suelo.",
+    "alt": "Escuela de Artes Plásticas: bóvedas y muros de ladrillo vistos a ras de suelo.",
+    "ficha": [
+     [
+      "Tipo",
+      "Fotografía en blanco y negro"
+     ],
+     [
+      "Título",
+      "Bóvedas y muros de ladrillo vistos a ras de suelo"
+     ],
+     [
+      "Fecha",
+      "Por identificar"
+     ],
+     [
+      "Autor",
+      "Por identificar"
+     ],
+     [
+      "Fuente",
+      "Por identificar"
+     ],
+     [
+      "Obra",
+      "Escuela de Artes Plásticas (Ricardo Porro)"
+     ]
+    ]
+   },
+   "estado2012": {
+    "src": "assets/img/isa/isa-artes-plasticas-estado-2012.webp",
+    "w": 850,
+    "h": 433,
+    "cap": "Escuela de Artes Plásticas: cúpulas, lucernarios y bóvedas.",
+    "alt": "Escuela de Artes Plásticas: cúpulas, lucernarios y bóvedas.",
+    "ficha": [
+     [
+      "Tipo",
+      "Fotografía en blanco y negro"
+     ],
+     [
+      "Título",
+      "Cúpulas, lucernarios y bóvedas del conjunto"
+     ],
+     [
+      "Fecha",
+      "2012 (por confirmar)"
+     ],
+     [
+      "Autor",
+      "Christian Zecchin (por confirmar)"
+     ],
+     [
+      "Fuente",
+      "Por identificar"
+     ],
+     [
+      "Obra",
+      "Escuela de Artes Plásticas (Ricardo Porro)"
+     ]
+    ]
+   },
+   "satelital": {
+    "src": "assets/img/isa/isa-vista-satelital-2007.webp",
+    "w": 1048,
+    "h": 930,
+    "cap": "Vista satelital del conjunto de las Escuelas Nacionales de Arte (24 de enero de 2007).",
+    "alt": "Vista satelital del conjunto de las Escuelas Nacionales de Arte (24 de enero de 2007).",
+    "ficha": [
+     [
+      "Tipo",
+      "Imagen satelital"
+     ],
+     [
+      "Título",
+      "Vista satelital del conjunto de las Escuelas Nacionales de Arte, Cubanacán"
+     ],
+     [
+      "Fecha",
+      "24 de enero de 2007"
+     ],
+     [
+      "Autor",
+      "DigitalGlobe (imagen © 2009)"
+     ],
+     [
+      "Fuente",
+      "Google Earth"
+     ],
+     [
+      "Lugar",
+      "23°05′17,64″ N, 82°26′56,02″ O · altitud de observación 781 m"
+     ]
+    ]
+   }
+  }
+ }
+};
+    const largeImages = Object.fromEntries(Object.entries(workData).map(([k, v]) => [k, v.img]));
+    const SPEC_LABELS = ["Estilo", "Materiales", "Autoría", "Significado"];
+    const workOrder = Object.keys(workData);
+
+    let modalState = null;          // id del edificio abierto
+    let lastFocus = null;           // elemento que abrió el popup
+    let lightboxReturnFocus = null;
+    let currentGallery = [];        // fotos de la galería del popup abierto (en orden)
+    let lbList = [];                // lista que recorre el visor ampliado
+    let lbIndex = 0;
+    let figCount = 0;
+    let fichaReturnFocus = null;
+
+    const $ = (id) => document.getElementById(id);
+    const isModalOpen = () => $('detailModal').classList.contains('open');
+    const isLightboxOpen = () => $('imageLightbox').classList.contains('open');
+    function el(tag, cls, text) {
+      const e = document.createElement(tag);
+      if (cls) e.className = cls;
+      if (text != null) e.textContent = text;
+      return e;
+    }
+
+    // ---------- Contenido del popup ----------
+    function paragraphs(host, text, cls) {
+      String(text).split(/\n\n+/).forEach((t) => host.appendChild(el('p', cls, t)));
+    }
+
+    function galleryItem(img, label) {
+      const idx = currentGallery.length;
+      currentGallery.push({ full: img.full, alt: img.alt || img.caption, caption: img.caption, label: label, source: img.source || '' });
+      const b = el('button', 'gallery-item');
+      b.type = 'button';
+      b.setAttribute('aria-label', 'Ampliar foto: ' + img.caption);
+      const im = el('img');
+      im.src = img.thumb; im.alt = img.alt || img.caption; im.loading = 'lazy'; im.width = 480; im.height = 360;
+      b.appendChild(im);
+      b.appendChild(el('span', 'gallery-caption', img.caption));
+      b.addEventListener('click', () => openGallery(idx));
+      return b;
+    }
+
+    function renderGroups(host, groups, short) {
+      groups.forEach((g) => {
+        const box = el('div', 'gallery-group');
+        box.appendChild(el('h5', 'gallery-group-title', g.title));
+        if (g.paragraphs) g.paragraphs.forEach((t) => box.appendChild(el('p', 'modal-p', t)));
+        const grid = el('div', 'gallery-grid' + (g.images.length === 1 ? ' gallery-single' : ''));
+        g.images.forEach((img) => grid.appendChild(galleryItem(img, short + ' · ' + g.title)));
+        box.appendChild(grid);
+        host.appendChild(box);
+      });
+    }
+
+    function renderVideo(host, sec) {
+      host.appendChild(el('h4', 'modal-section-title', sec.heading));
+      const slot = el('div', 'video-slot');
+      if (sec.src) {
+        slot.classList.add('has-video');
+        const v = el('video'); v.controls = true; v.preload = 'metadata'; v.setAttribute('playsinline', '');
+        if (sec.poster) v.poster = sec.poster;
+        const s = el('source'); s.src = sec.src; s.type = 'video/mp4'; v.appendChild(s);
+        slot.appendChild(v);
+      } else if (sec.url) {
+        slot.classList.add('has-video');
+        const f = el('iframe'); f.src = sec.url; f.title = sec.heading; f.loading = 'lazy'; f.allowFullscreen = true;
+        f.setAttribute('allow', 'accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen');
+        slot.appendChild(f);
+      } else {
+        slot.appendChild(el('span', 'video-slot-label', 'Video próximamente'));
+      }
+      host.appendChild(slot);
+      if (sec.caption && !sec.src && !sec.url) host.appendChild(el('p', 'video-caption', sec.caption));
+    }
+
+    // ---------- Secciones tipo «documento» (texto con figuras intercaladas) ----------
+    function figureBlock(d, id) {
+      const im = d.images[id];
+      figCount += 1;
+      const n = figCount;
+      const fig = el('figure', 'inline-figure');
+      const b = el('button', 'figure-btn');
+      b.type = 'button';
+      b.setAttribute('aria-label', 'Ver ficha técnica de la figura ' + n + ': ' + im.cap);
+      const img = el('img');
+      img.src = im.src; img.alt = im.alt; img.loading = 'lazy'; img.width = im.w; img.height = im.h;
+      b.appendChild(img);
+      b.appendChild(el('span', 'figure-badge', 'Ficha técnica'));
+      b.addEventListener('click', () => openFicha(d, id, n));
+      fig.appendChild(b);
+      const cap = el('figcaption', 'figure-caption');
+      cap.appendChild(el('strong', 'fig-num', 'Fig. ' + n + ' · '));
+      cap.appendChild(document.createTextNode(im.cap));
+      fig.appendChild(cap);
+      return fig;
+    }
+
+    function renderDoc(s, sec, d) {
+      s.appendChild(el('h4', 'modal-section-title', sec.heading));
+      (sec.blocks || []).forEach((b) => {
+        if (b.p != null) {
+          const p = el('p', 'modal-p');
+          if (b.lead) p.appendChild(el('strong', 'p-lead', b.lead + ' '));
+          p.appendChild(document.createTextNode(b.p));
+          s.appendChild(p);
+        } else if (b.sub) {
+          s.appendChild(el('h5', 'modal-subtitle', b.sub));
+        } else if (b.list) {
+          const box = el('div', 'info-list');
+          b.list.forEach((it) => {
+            const r = el('div', 'info-row');
+            r.appendChild(el('strong', 'info-term', it.term));
+            r.appendChild(el('span', 'info-desc', it.text));
+            box.appendChild(r);
+          });
+          s.appendChild(box);
+        } else if (b.people) {
+          const grid = el('div', 'people-grid');
+          b.people.forEach((p) => {
+            const c = el('article', 'person-card person-' + p.tag);
+            c.appendChild(el('div', 'person-name', p.name));
+            c.appendChild(el('div', 'person-dates', p.dates));
+            c.appendChild(el('p', 'person-text', p.text));
+            const cu = el('p', 'person-cuba');
+            cu.appendChild(el('strong', null, p.noteLabel));
+            cu.appendChild(document.createTextNode(p.cuba));
+            c.appendChild(cu);
+            grid.appendChild(c);
+          });
+          s.appendChild(grid);
+        } else if (b.timeline) {
+          s.appendChild(el('h5', 'modal-subtitle', b.timeline.title));
+          const ol = el('ol', 'timeline-list');
+          b.timeline.items.forEach((it) => {
+            const li = el('li', 'tl-item');
+            li.appendChild(el('span', 'tl-year', it.year));
+            li.appendChild(el('span', 'tl-text', it.text));
+            ol.appendChild(li);
+          });
+          s.appendChild(ol);
+        } else if (b.schools) {
+          const grid = el('div', 'school-grid');
+          b.schools.forEach((x) => {
+            const c = el('article', 'school-card nac-' + x.nac.toLowerCase());
+            c.appendChild(el('div', 'school-name', x.name));
+            c.appendChild(el('div', 'school-meta', x.arq + ' · ' + x.nac + ' · ' + x.estado));
+            c.appendChild(el('p', 'school-text', x.text));
+            grid.appendChild(c);
+          });
+          s.appendChild(grid);
+          if (b.note) s.appendChild(el('p', 'video-caption', b.note));
+        } else if (b.refs) {
+          const ol = el('ol', 'refs-list');
+          b.refs.forEach((r) => {
+            const li = el('li');
+            li.appendChild(document.createTextNode(r.cite + ' '));
+            li.appendChild(el('em', null, r.title));
+            li.appendChild(document.createTextNode(' ' + r.rest));
+            li.appendChild(el('span', 'refs-note', r.note));
+            ol.appendChild(li);
+          });
+          s.appendChild(ol);
+        } else if (b.links) {
+          const box = el('div', 'link-cards');
+          b.links.forEach((l) => {
+            const a = el('a', 'link-card');
+            a.href = l.url; a.target = '_blank'; a.rel = 'noopener noreferrer';
+            a.appendChild(el('span', 'link-card-kicker', l.kicker));
+            a.appendChild(el('span', 'link-card-title', l.title));
+            a.appendChild(el('span', 'link-card-cta', 'Ver en YouTube ↗'));
+            box.appendChild(a);
+          });
+          s.appendChild(box);
+          if (b.note) s.appendChild(el('p', 'video-caption', b.note));
+        } else if (b.fig) {
+          s.appendChild(figureBlock(d, b.fig));
+        }
+      });
+    }
+
+    function quoteBlock(q) {
+      const b = el('blockquote', 'modal-quote' + (/\/\//.test(q.text) ? ' is-inscription' : ''));
+      b.appendChild(el('span', 'modal-quote-text', q.text));
+      if (q.caption) b.appendChild(el('span', 'modal-quote-caption', q.caption));
+      return b;
+    }
+
+    function renderSections(d) {
+      const host = $('modalSections');
+      host.textContent = '';
+      currentGallery = [];
+      figCount = 0;
+      (d.sections || []).forEach((sec) => {
+        const s = el('section', 'modal-section' + (sec.author ? ' author-' + sec.author : ''));
+        if (sec.type === 'people') {
+          s.appendChild(el('h4', 'modal-section-title', sec.heading));
+          s.appendChild(el('p', 'modal-p', sec.intro));
+          const grid = el('div', 'people-grid');
+          sec.items.forEach((p) => {
+            const c = el('article', 'person-card person-' + p.tag);
+            c.appendChild(el('div', 'person-name', p.name));
+            c.appendChild(el('div', 'person-dates', p.dates));
+            c.appendChild(el('p', 'person-text', p.text));
+            const cu = el('p', 'person-cuba');
+            cu.appendChild(el('strong', null, p.noteLabel || 'En Cuba'));
+            cu.appendChild(document.createTextNode(p.cuba));
+            c.appendChild(cu);
+            grid.appendChild(c);
+          });
+          s.appendChild(grid);
+          if (sec.quote) s.appendChild(quoteBlock(sec.quote));
+        } else if (sec.type === 'text') {
+          s.appendChild(el('h4', 'modal-section-title', sec.heading));
+          (sec.paragraphs || []).forEach((t) => s.appendChild(el('p', 'modal-p', t)));
+          if (sec.quote) s.appendChild(quoteBlock(sec.quote));
+          if (sec.list) {
+            if (sec.listTitle) s.appendChild(el('h5', 'info-list-title', sec.listTitle));
+            const box = el('div', 'info-list');
+            sec.list.forEach((it) => {
+              const r = el('div', 'info-row');
+              r.appendChild(el('strong', 'info-term', it.term));
+              r.appendChild(el('span', 'info-desc', it.text));
+              box.appendChild(r);
+            });
+            s.appendChild(box);
+          }
+          (sec.after || []).forEach((t) => s.appendChild(el('p', 'modal-p', t)));
+        } else if (sec.type === 'timeline') {
+          s.appendChild(el('h4', 'modal-section-title', sec.heading));
+          const ol = el('ol', 'timeline-list');
+          sec.items.forEach((it) => {
+            const li = el('li', 'tl-item');
+            li.appendChild(el('span', 'tl-year', it.year));
+            li.appendChild(el('span', 'tl-text', it.text));
+            ol.appendChild(li);
+          });
+          s.appendChild(ol);
+        } else if (sec.type === 'gallery') {
+          s.appendChild(el('h4', 'modal-section-title', sec.heading));
+          renderGroups(s, sec.groups || [], sec.short);
+        } else if (sec.type === 'author') {
+          s.appendChild(el('span', 'author-badge', sec.badge));
+          s.appendChild(el('h4', 'modal-section-title', sec.heading));
+          (sec.paragraphs || []).forEach((t) => s.appendChild(el('p', 'modal-p', t)));
+          renderGroups(s, sec.groups || [], sec.short);
+        } else if (sec.type === 'doc') {
+          renderDoc(s, sec, d);
+        } else if (sec.type === 'video') {
+          renderVideo(s, sec);
+        }
+        host.appendChild(s);
+      });
+    }
+
+    function fillModal(id) {
+      const d = workData[id];
+      modalState = id;
+      $('modalYear').textContent = d.year + ' · ' + d.band;
+      $('modalTitle').textContent = d.title;
+      $('modalSculptor').textContent = d.sub;
+      const desc = $('modalDescription'); desc.textContent = ''; paragraphs(desc, d.desc, null);
+      const thumb = $('modalThumb'); thumb.src = d.img; thumb.alt = d.alt;
+      const specs = $('modalSpecs'); specs.textContent = '';
+      SPEC_LABELS.forEach((label, i) => {
+        const cell = el('div');
+        cell.appendChild(el('div', 'modal-spec-label', label));
+        cell.appendChild(el('div', 'modal-spec-val', d.specs[i] || '-'));
+        specs.appendChild(cell);
+      });
+      renderSections(d);
+      $('modalNavLabel').textContent = 'EDIFICIO ' + (workOrder.indexOf(id) + 1) + ' / ' + workOrder.length;
+      document.querySelector('#detailModal .modal-card').scrollTop = 0;
+    }
+
+    // ---------- Popup ----------
+    function openModal(id) {
+      if (!workData[id]) return;
+      fillModal(id);
+      if (!isModalOpen()) {
+        lastFocus = document.activeElement;
+        $('detailModal').classList.add('open');
+        $('posterRoot').inert = true;            // el cartel queda inactivo bajo el popup
+        $('modalCloseBtn').focus();
+      }
+    }
+
+    function closeModal() {
+      if (!isModalOpen()) return;
+      $('detailModal').classList.remove('open');
+      $('posterRoot').inert = false;
+      modalState = null;
+      if (lastFocus && document.contains(lastFocus)) lastFocus.focus();
+    }
+
+    function closeModalOnBackdrop(e) { if (e.target.id === 'detailModal') closeModal(); }
+
+    function modalStep(dir) {
+      if (!modalState) return;
+      const i = (workOrder.indexOf(modalState) + dir + workOrder.length) % workOrder.length;
+      fillModal(workOrder[i]);
+    }
+
+    // ---------- Visor de imagen ampliada (sobre el popup) ----------
+    function renderLightbox() {
+      const it = lbList[lbIndex];
+      const img = $('lightboxImg');
+      img.src = it.full; img.alt = it.alt;
+      const multi = lbList.length > 1;
+      $('lightboxPrev').hidden = !multi; $('lightboxNext').hidden = !multi;
+      const cap = $('lightboxCaption');
+      if (it.caption) {
+        cap.hidden = false;
+        $('lightboxMeta').textContent = (it.label ? it.label + ' · ' : '') + (lbIndex + 1) + ' / ' + lbList.length;
+        $('lightboxText').textContent = it.caption + (it.source ? ' (Fuente: ' + it.source + ')' : '');
+      } else {
+        cap.hidden = true;
+      }
+    }
+
+    function showLightbox(list, index) {
+      lbList = list; lbIndex = index;
+      lightboxReturnFocus = document.activeElement;
+      renderLightbox();
+      $('imageLightbox').classList.add('open');
+      $('detailModal').inert = true;             // el popup queda debajo, intacto
+      $('fichaOverlay').inert = true;            // y la ficha técnica, si el visor se abrió desde ella
+      $('lightboxCloseBtn').focus();
+    }
+
+    function openLightbox() {                     // miniatura del edificio
+      if (!modalState) return;
+      showLightbox([{ full: largeImages[modalState], alt: workData[modalState].title + ' (imagen ampliada)', caption: '', label: '', source: '' }], 0);
+    }
+
+    function openGallery(i) { showLightbox(currentGallery.slice(), i); }
+
+    function lightboxStep(dir) {
+      if (lbList.length < 2) return;
+      lbIndex = (lbIndex + dir + lbList.length) % lbList.length;
+      renderLightbox();
+    }
+
+    function closeLightbox() {
+      if (!isLightboxOpen()) return;
+      $('imageLightbox').classList.remove('open');
+      $('lightboxImg').removeAttribute('src');
+      $('fichaOverlay').inert = false;
+      $('detailModal').inert = isFichaOpen();
+      if (lightboxReturnFocus && document.contains(lightboxReturnFocus)) lightboxReturnFocus.focus();
+    }
+
+    function closeLightboxOnBackdrop(e) { if (e.target.id === 'imageLightbox') closeLightbox(); }
+
+    // ---------- Ficha técnica de una imagen (sobre el popup) ----------
+    function isFichaOpen() { return $('fichaOverlay').classList.contains('open'); }
+
+    function openFicha(d, id, n) {
+      const im = d.images[id];
+      $('fichaImg').src = im.src;
+      $('fichaImg').alt = im.alt;
+      $('fichaKicker').textContent = 'Ficha técnica · Fig. ' + n;
+      $('fichaTitle').textContent = im.cap;
+      const dl = $('fichaList');
+      dl.textContent = '';
+      im.ficha.forEach((pair) => {
+        const row = el('div', 'ficha-row');
+        row.appendChild(el('dt', null, pair[0]));
+        row.appendChild(el('dd', pair[1] === 'Por identificar' ? 'is-pending' : null, pair[1]));
+        dl.appendChild(row);
+      });
+      fichaReturnFocus = document.activeElement;
+      $('fichaOverlay').classList.add('open');
+      $('detailModal').inert = true;               // el popup del edificio queda debajo, intacto
+      $('fichaOverlay').querySelector('.ficha-card').scrollTop = 0;
+      $('fichaCloseBtn').focus();
+    }
+
+    function openFichaImage() {                   // ampliar la imagen de la ficha técnica
+      const img = $('fichaImg');
+      if (!img.getAttribute('src')) return;
+      showLightbox([{ full: img.getAttribute('src'), alt: img.alt, caption: '', label: '', source: '' }], 0);
+    }
+
+    function closeFicha() {
+      if (!isFichaOpen()) return;
+      $('fichaOverlay').classList.remove('open');
+      $('fichaImg').removeAttribute('src');
+      $('detailModal').inert = false;
+      if (fichaReturnFocus && document.contains(fichaReturnFocus)) fichaReturnFocus.focus();
+    }
+
+    function closeFichaOnBackdrop(e) { if (e.target.id === 'fichaOverlay') closeFicha(); }
+
+    // ---------- Teclado ----------
+    function trapTab(e, root) {
+      const f = [...root.querySelectorAll('button, video[controls], iframe, a[href]')].filter((n) => !n.hidden && !n.disabled && n.offsetParent !== null);
+      if (!f.length) return;
+      const first = f[0], last = f[f.length - 1];
+      if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+      else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+    }
+
+    document.addEventListener('keydown', (e) => {
+      if (isLightboxOpen()) {
+        if (e.key === 'Escape') closeLightbox();
+        else if (e.key === 'ArrowLeft') lightboxStep(-1);
+        else if (e.key === 'ArrowRight') lightboxStep(1);
+        else if (e.key === 'Tab') trapTab(e, $('imageLightbox'));
+        return;
+      }
+      if (isFichaOpen()) {
+        if (e.key === 'Escape') closeFicha();
+        else if (e.key === 'Tab') trapTab(e, $('fichaOverlay'));
+        return;
+      }
+      if (isModalOpen()) {
+        if (e.key === 'Escape') { closeModal(); return; }
+        const typing = e.target && /^(VIDEO|IFRAME)$/.test(e.target.tagName);
+        if (!typing && e.key === 'ArrowLeft') { modalStep(-1); return; }
+        if (!typing && e.key === 'ArrowRight') { modalStep(1); return; }
+        if (e.key === 'Tab') trapTab(e, $('detailModal'));
+        return;
+      }
+      const item = e.target.closest && e.target.closest('.sculpture-item');
+      if (item && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); openModal(item.dataset.sculpture); }
+    });
+
+  </script>
+</body>
+</html>
